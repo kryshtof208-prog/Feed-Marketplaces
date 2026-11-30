@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-30T06:06:13.169Z">
+<yml_catalog date="2026-11-30T14:06:13.395Z">
   <shop>
     <categories>
       <category id="1061" portal_id="Чемоданы">Валізи</category>
@@ -124,7 +124,7 @@
         <param name="Матеріал коліс">Поліуретан</param>
       </offer>
       <offer id="53103-M-Champagne" available="true">
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <name_ru>Чемодан из полипропилена Madisson 53103 средний 65л шампань (53103-M-Champagne)</name_ru>
         <name_ua>Валіза з поліпропілену Madisson 53103 середня 65л шампань (53103-M-Champagne)</name_ua>
         <price>2350</price>
@@ -978,7 +978,7 @@
         <param name="Матеріал коліс">Поліуретан</param>
       </offer>
       <offer id="53103-Set-Champagne" available="true">
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <name_ru>Набор чемоданов из полипропилена Madisson 53103 3 в 1 шампань (53103-Set-Champagne)</name_ru>
         <name_ua>Набір валіз з поліпропілену Madisson 53103 3 в 1 шампань (53103-Set-Champagne)</name_ua>
         <price>5625</price>
@@ -1086,34 +1086,6 @@
         <param name="Кількість коліс">4 шт</param>
         <param name="Вбудований замок">Кодовий</param>
         <param name="Об'єм">Маленькі (до 50 л)</param>
-        <param name="Тип закриття">На блискавці</param>
-        <param name="Корпус">Жорсткий</param>
-        <param name="Матеріал коліс">Поліуретан</param>
-      </offer>
-      <offer id="19168-L-Champagne" available="true">
-        <quantity_in_stock>1</quantity_in_stock>
-        <name_ru>Чемодан Wings 19168 большой 97 л шампань (19168-L-Champagne)</name_ru>
-        <name_ua>Валіза Wings 19168 велика 97 л шампань (19168-L-Champagne)</name_ua>
-        <price>2600</price>
-        <categoryId>1061</categoryId>
-        <vendor>Wings</vendor>
-        <country>Польща</country>
-        <description_ru>Чемодан Wings 19168 большой 97 л шампань (19168-L-Champagne)</description_ru>
-        <description_ua>Валізи Wings 19168 з полікарбонату виготовлені з надміцного та ударостійкого матеріалу. Корпус надійно захищає крихкі речі від пошкоджень та стійкий до появи тріщин. Валізи оснащені подвійними поворотними колесами 360°, вбудованим кодовим замком для захисту багажу та продуманою внутрішньою організацією з ременями-фіксаторами й додатковими кишенями. Розмір XS - ультракомпактний варіант для коротких відряджень та поїздок на 1-2 дні. Ідеально підходить для авіаперельотів як безкоштовна ручна поклажа у лоукостерів, а також для подорожей потягом чи авто. Вага завантаження 5-7кг. Розмір S - компактний варіант для коротких поїздок на 3-5 днів. Підходить для авіаперельотів як стандартна ручна поклажа, а також для подорожей потягом, автобусом чи автомобілем. Вага завантаження 12-15 кг. Розмір M - універсальний варіант для поїздок на 5-10 днів. Оптимальний для авіаперельотів як багаж, а також для подорожей потягом, автобусом чи автомобілем. Оснащений безшумними колесами для комфортного переміщення. Вага завантаження 18-20 кг. Розмір L - максимально місткий варіант для подорожей від 10 днів та сімейних поїздок. Призначений для перевезення в багажному відділенні літака, а також підходить для потягів, автобусів та автомобілів. Посилені колеса забезпечують легке керування важким багажем. Вага завантаження 22-25 кг.</description_ua>
-        <picture>https://sklad-valiz.com.ua/content/images/27/valiza-wings-19168-velyka-97-l-shampan-19168-l-champagne-27084473747341_+c0921c941b.jpg</picture>
-        <picture>https://sklad-valiz.com.ua/content/images/27/valiza-wings-19168-velyka-97-l-shampan-19168-l-champagne-26015135934745_+16162bd42d.jpg</picture>
-        <picture>https://sklad-valiz.com.ua/content/images/27/valiza-wings-19168-velyka-97-l-shampan-19168-l-champagne-30135668488159_+29bd04a1c6.jpg</picture>
-        <picture>https://sklad-valiz.com.ua/content/images/27/valiza-wings-19168-velyka-97-l-shampan-19168-l-champagne-31856951778147_+c6111c51d5.jpg</picture>
-        <picture>https://sklad-valiz.com.ua/content/images/27/valiza-wings-19168-velyka-97-l-shampan-19168-l-champagne-92688725121353_+335268e30a.jpg</picture>
-        <picture>https://sklad-valiz.com.ua/content/images/27/valiza-wings-19168-velyka-97-l-shampan-19168-l-champagne-79046577255166_+acf6f5c8d9.jpg</picture>
-        <picture>https://sklad-valiz.com.ua/content/images/27/valiza-wings-19168-velyka-97-l-shampan-19168-l-champagne-77650333096500_+bbe7aa4147.jpg</picture>
-        <param name="Колір">Шампань</param>
-        <param name="Тип">Валізи</param>
-        <param name="Матеріал корпусу">Полікарбонат</param>
-        <param name="Стать">Унісекс</param>
-        <param name="Кількість коліс">4 шт</param>
-        <param name="Вбудований замок">Кодовий</param>
-        <param name="Об'єм">Великі (90 - 100 л)</param>
         <param name="Тип закриття">На блискавці</param>
         <param name="Корпус">Жорсткий</param>
         <param name="Матеріал коліс">Поліуретан</param>
@@ -1808,7 +1780,7 @@
         <param name="Стать">Унісекс</param>
       </offer>
       <offer id="1010-Red" available="true">
-        <quantity_in_stock>15</quantity_in_stock>
+        <quantity_in_stock>14</quantity_in_stock>
         <name_ru>Багажный ремень Snowball 160см красный (1010-Red)</name_ru>
         <name_ua>Багажний ремінь Snowball 160см червоний (1010-Red)</name_ua>
         <price>120</price>
@@ -2077,7 +2049,7 @@
         <param name="Матеріал коліс">Поліуретан</param>
       </offer>
       <offer id="DPC-Purple-M" available="true">
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <name_ru>Чехол для чемодана дайвинг баклажановый DPC-Purple-M</name_ru>
         <name_ua>Чохол для валізи дайвінг баклажановий DPC-Purple-M</name_ua>
         <price>500</price>
@@ -3585,7 +3557,7 @@
         <param name="Матеріал коліс">Поліуретан</param>
       </offer>
       <offer id="65803-S-Champagne" available="true">
-        <quantity_in_stock>8</quantity_in_stock>
+        <quantity_in_stock>7</quantity_in_stock>
         <name_ru>Чемодан с расширением Carbon 65803 малый 40л шампань (65803-S-Champagne)</name_ru>
         <name_ua>Валіза з розширенням Carbon 65803 мала 40л шампань (65803-S-Champagne)</name_ua>
         <price>1710</price>
@@ -3608,7 +3580,7 @@
         <param name="Матеріал коліс">Поліуретан</param>
       </offer>
       <offer id="65803-M-Champagne" available="true">
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <name_ru>Чемодан с расширением Carbon 65803 средний 67л шампань (65803-M-Champagne)</name_ru>
         <name_ua>Валіза з розширенням Carbon 65803 середня 67л шампань (65803-M-Champagne)</name_ua>
         <price>2400</price>
@@ -4506,7 +4478,7 @@
         <param name="Матеріал коліс">Поліуретан</param>
       </offer>
       <offer id="65903-M-Gray" available="true">
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <name_ru>Чемодан с расширением Carbon 65903 средний 67л серый (65903-M-Gray)</name_ru>
         <name_ua>Валіза з розширенням Carbon 65903 середня 67л сіра (65903-M-Gray)</name_ua>
         <price>2750</price>
@@ -4813,34 +4785,6 @@
         <param name="Корпус">Жорсткий</param>
         <param name="Матеріал коліс">Поліуретан</param>
       </offer>
-      <offer id="1403-M-Champagne" available="true">
-        <quantity_in_stock>1</quantity_in_stock>
-        <name_ru>Чемодан из полипропилена Carbon 1403 средний 65л шампань (1403-M-Champagne)</name_ru>
-        <name_ua>Валіза з поліпропілену Carbon 1403 середня 65л шампань (1403-M-Champagne)</name_ua>
-        <price>2100</price>
-        <categoryId>1061</categoryId>
-        <vendor>Carbon</vendor>
-        <country>Україна</country>
-        <description_ru>Чемодан из полипропилена Carbon 1403 средний 65л шампань (1403-M-Champagne)</description_ru>
-        <description_ua>Валізи Carbon 1403 виготовлені з міцного та гнучкого матеріалу, який витримує удари й навантаження та не тріскається навіть при неповному завантаженні. Усі моделі оснащені подвійними колесами з обертанням на 360°, кодовим замком для захисту речей та продуманим внутрішнім простором із фіксаторами багажу. Розмір S - компактний варіант для коротких поїздок на 3-5 днів. Підходить для авіаперельотів як ручна поклажа, а також для подорожей потягом, автобусом чи автомобілем. Вага завантаження 12-15 кг. Розмір M - універсальний варіант для поїздок на 5-10 днів. Оптимальний для авіаперельотів як багаж, а також для подорожей потягом, автобусом чи автомобілем. Оснащений безшумними колесами для комфортного переміщення. Вага завантаження 18-20кг. Розмір L - максимально місткий варіант для подорожей від 10 днів та сімейних поїздок. Призначений для перевезення в багажному відділенні, а також підходить для потягів, автобусів та автомобілів. Посилені колеса забезпечують легке керування важким багажем. Вага завантаження 22-25кг.</description_ua>
-        <picture>https://sklad-valiz.com.ua/content/images/20/valiza-z-polipropilenu-carbon-1403-serednia-65l-shampan-1403-m-champagne-85297731523508_+172e14294f.jpg</picture>
-        <picture>https://sklad-valiz.com.ua/content/images/20/valiza-z-polipropilenu-carbon-1403-serednia-65l-shampan-1403-m-champagne-48777907655504_+559ee157dc.jpg</picture>
-        <picture>https://sklad-valiz.com.ua/content/images/20/valiza-z-polipropilenu-carbon-1403-serednia-65l-shampan-1403-m-champagne-23759836172528_+7f8cd46c59.jpg</picture>
-        <picture>https://sklad-valiz.com.ua/content/images/20/valiza-z-polipropilenu-carbon-1403-serednia-65l-shampan-1403-m-champagne-18642777455973_+48c1e55810.jpg</picture>
-        <picture>https://sklad-valiz.com.ua/content/images/20/valiza-z-polipropilenu-carbon-1403-serednia-65l-shampan-1403-m-champagne-44472310560501_+d4983cca5c.jpg</picture>
-        <picture>https://sklad-valiz.com.ua/content/images/20/valiza-z-polipropilenu-carbon-1403-serednia-65l-shampan-1403-m-champagne-59566344021722_+655922e094.jpg</picture>
-        <picture>https://sklad-valiz.com.ua/content/images/20/valiza-z-polipropilenu-carbon-1403-serednia-65l-shampan-1403-m-champagne-75167294189714_+ea95d33791.jpg</picture>
-        <param name="Колір">Шампань</param>
-        <param name="Тип">Валізи</param>
-        <param name="Матеріал корпусу">Поліпропілен</param>
-        <param name="Стать">Унісекс</param>
-        <param name="Кількість коліс">4 шт</param>
-        <param name="Вбудований замок">Кодовий</param>
-        <param name="Об'єм">Середні (50 – 89.9 л)</param>
-        <param name="Тип закриття">На блискавці</param>
-        <param name="Корпус">Жорсткий</param>
-        <param name="Матеріал коліс">Поліуретан</param>
-      </offer>
       <offer id="1403-M-RoseGold" available="true">
         <quantity_in_stock>2</quantity_in_stock>
         <name_ru>Чемодан из полипропилена Carbon 1403 средний 65л розовое золото (1403-M-RoseGold)</name_ru>
@@ -4870,7 +4814,7 @@
         <param name="Матеріал коліс">Поліуретан</param>
       </offer>
       <offer id="1403-L-Black" available="true">
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <name_ru>Чемодан из полипропилена Carbon 1403 большой 98л черный (1403-L-Black)</name_ru>
         <name_ua>Валіза з поліпропілену Carbon 1403 велика 98л чорна (1403-L-Black)</name_ua>
         <price>2200</price>
@@ -9696,6 +9640,34 @@
         <param name="Корпус">Жорсткий</param>
         <param name="Матеріал коліс">Поліуретан</param>
       </offer>
+      <offer id="19168-L-Champagne" available="false">
+        <quantity_in_stock>0</quantity_in_stock>
+        <name_ru>Чемодан Wings 19168 большой 97 л шампань (19168-L-Champagne)</name_ru>
+        <name_ua>Валіза Wings 19168 велика 97 л шампань (19168-L-Champagne)</name_ua>
+        <price>2600</price>
+        <categoryId>1061</categoryId>
+        <vendor>Wings</vendor>
+        <country>Польща</country>
+        <description_ru>Чемодан Wings 19168 большой 97 л шампань (19168-L-Champagne)</description_ru>
+        <description_ua>Валізи Wings 19168 з полікарбонату виготовлені з надміцного та ударостійкого матеріалу. Корпус надійно захищає крихкі речі від пошкоджень та стійкий до появи тріщин. Валізи оснащені подвійними поворотними колесами 360°, вбудованим кодовим замком для захисту багажу та продуманою внутрішньою організацією з ременями-фіксаторами й додатковими кишенями. Розмір XS - ультракомпактний варіант для коротких відряджень та поїздок на 1-2 дні. Ідеально підходить для авіаперельотів як безкоштовна ручна поклажа у лоукостерів, а також для подорожей потягом чи авто. Вага завантаження 5-7кг. Розмір S - компактний варіант для коротких поїздок на 3-5 днів. Підходить для авіаперельотів як стандартна ручна поклажа, а також для подорожей потягом, автобусом чи автомобілем. Вага завантаження 12-15 кг. Розмір M - універсальний варіант для поїздок на 5-10 днів. Оптимальний для авіаперельотів як багаж, а також для подорожей потягом, автобусом чи автомобілем. Оснащений безшумними колесами для комфортного переміщення. Вага завантаження 18-20 кг. Розмір L - максимально місткий варіант для подорожей від 10 днів та сімейних поїздок. Призначений для перевезення в багажному відділенні літака, а також підходить для потягів, автобусів та автомобілів. Посилені колеса забезпечують легке керування важким багажем. Вага завантаження 22-25 кг.</description_ua>
+        <picture>https://sklad-valiz.com.ua/content/images/27/valiza-wings-19168-velyka-97-l-shampan-19168-l-champagne-27084473747341_+c0921c941b.jpg</picture>
+        <picture>https://sklad-valiz.com.ua/content/images/27/valiza-wings-19168-velyka-97-l-shampan-19168-l-champagne-26015135934745_+16162bd42d.jpg</picture>
+        <picture>https://sklad-valiz.com.ua/content/images/27/valiza-wings-19168-velyka-97-l-shampan-19168-l-champagne-30135668488159_+29bd04a1c6.jpg</picture>
+        <picture>https://sklad-valiz.com.ua/content/images/27/valiza-wings-19168-velyka-97-l-shampan-19168-l-champagne-31856951778147_+c6111c51d5.jpg</picture>
+        <picture>https://sklad-valiz.com.ua/content/images/27/valiza-wings-19168-velyka-97-l-shampan-19168-l-champagne-92688725121353_+335268e30a.jpg</picture>
+        <picture>https://sklad-valiz.com.ua/content/images/27/valiza-wings-19168-velyka-97-l-shampan-19168-l-champagne-79046577255166_+acf6f5c8d9.jpg</picture>
+        <picture>https://sklad-valiz.com.ua/content/images/27/valiza-wings-19168-velyka-97-l-shampan-19168-l-champagne-77650333096500_+bbe7aa4147.jpg</picture>
+        <param name="Колір">Шампань</param>
+        <param name="Тип">Валізи</param>
+        <param name="Матеріал корпусу">Полікарбонат</param>
+        <param name="Стать">Унісекс</param>
+        <param name="Кількість коліс">4 шт</param>
+        <param name="Вбудований замок">Кодовий</param>
+        <param name="Об'єм">Великі (90 - 100 л)</param>
+        <param name="Тип закриття">На блискавці</param>
+        <param name="Корпус">Жорсткий</param>
+        <param name="Матеріал коліс">Поліуретан</param>
+      </offer>
       <offer id="19168-M-Grey" available="false">
         <quantity_in_stock>0</quantity_in_stock>
         <name_ru>Чемодан Wings 19168 средний 63 л серый (19168-M-Grey)</name_ru>
@@ -12009,6 +11981,34 @@
         <param name="Стать">Унісекс</param>
         <param name="Кількість коліс">4 шт</param>
         <param name="Вбудований замок">Кодовий</param>
+        <param name="Тип закриття">На блискавці</param>
+        <param name="Корпус">Жорсткий</param>
+        <param name="Матеріал коліс">Поліуретан</param>
+      </offer>
+      <offer id="1403-M-Champagne" available="false">
+        <quantity_in_stock>0</quantity_in_stock>
+        <name_ru>Чемодан из полипропилена Carbon 1403 средний 65л шампань (1403-M-Champagne)</name_ru>
+        <name_ua>Валіза з поліпропілену Carbon 1403 середня 65л шампань (1403-M-Champagne)</name_ua>
+        <price>2100</price>
+        <categoryId>1061</categoryId>
+        <vendor>Carbon</vendor>
+        <country>Україна</country>
+        <description_ru>Чемодан из полипропилена Carbon 1403 средний 65л шампань (1403-M-Champagne)</description_ru>
+        <description_ua>Валізи Carbon 1403 виготовлені з міцного та гнучкого матеріалу, який витримує удари й навантаження та не тріскається навіть при неповному завантаженні. Усі моделі оснащені подвійними колесами з обертанням на 360°, кодовим замком для захисту речей та продуманим внутрішнім простором із фіксаторами багажу. Розмір S - компактний варіант для коротких поїздок на 3-5 днів. Підходить для авіаперельотів як ручна поклажа, а також для подорожей потягом, автобусом чи автомобілем. Вага завантаження 12-15 кг. Розмір M - універсальний варіант для поїздок на 5-10 днів. Оптимальний для авіаперельотів як багаж, а також для подорожей потягом, автобусом чи автомобілем. Оснащений безшумними колесами для комфортного переміщення. Вага завантаження 18-20кг. Розмір L - максимально місткий варіант для подорожей від 10 днів та сімейних поїздок. Призначений для перевезення в багажному відділенні, а також підходить для потягів, автобусів та автомобілів. Посилені колеса забезпечують легке керування важким багажем. Вага завантаження 22-25кг.</description_ua>
+        <picture>https://sklad-valiz.com.ua/content/images/20/valiza-z-polipropilenu-carbon-1403-serednia-65l-shampan-1403-m-champagne-85297731523508_+172e14294f.jpg</picture>
+        <picture>https://sklad-valiz.com.ua/content/images/20/valiza-z-polipropilenu-carbon-1403-serednia-65l-shampan-1403-m-champagne-48777907655504_+559ee157dc.jpg</picture>
+        <picture>https://sklad-valiz.com.ua/content/images/20/valiza-z-polipropilenu-carbon-1403-serednia-65l-shampan-1403-m-champagne-23759836172528_+7f8cd46c59.jpg</picture>
+        <picture>https://sklad-valiz.com.ua/content/images/20/valiza-z-polipropilenu-carbon-1403-serednia-65l-shampan-1403-m-champagne-18642777455973_+48c1e55810.jpg</picture>
+        <picture>https://sklad-valiz.com.ua/content/images/20/valiza-z-polipropilenu-carbon-1403-serednia-65l-shampan-1403-m-champagne-44472310560501_+d4983cca5c.jpg</picture>
+        <picture>https://sklad-valiz.com.ua/content/images/20/valiza-z-polipropilenu-carbon-1403-serednia-65l-shampan-1403-m-champagne-59566344021722_+655922e094.jpg</picture>
+        <picture>https://sklad-valiz.com.ua/content/images/20/valiza-z-polipropilenu-carbon-1403-serednia-65l-shampan-1403-m-champagne-75167294189714_+ea95d33791.jpg</picture>
+        <param name="Колір">Шампань</param>
+        <param name="Тип">Валізи</param>
+        <param name="Матеріал корпусу">Поліпропілен</param>
+        <param name="Стать">Унісекс</param>
+        <param name="Кількість коліс">4 шт</param>
+        <param name="Вбудований замок">Кодовий</param>
+        <param name="Об'єм">Середні (50 – 89.9 л)</param>
         <param name="Тип закриття">На блискавці</param>
         <param name="Корпус">Жорсткий</param>
         <param name="Матеріал коліс">Поліуретан</param>
@@ -15337,7 +15337,7 @@
         <param name="Тип закриття">На блискавці</param>
       </offer>
       <offer id="DPC-Purple-L" available="true">
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <name_ru>Чехол для чемодана дайвинг баклажановый DPC-Purple-L</name_ru>
         <name_ua>Чохол для валізи дайвінг баклажановий DPC-Purple-L</name_ua>
         <price>500</price>
@@ -15494,7 +15494,7 @@
         <param name="Тип">Подушка</param>
       </offer>
       <offer id="TP01-Burgundy" available="true">
-        <quantity_in_stock>44</quantity_in_stock>
+        <quantity_in_stock>43</quantity_in_stock>
         <name_ru>Подушка для путешествий TP01-Burgundy</name_ru>
         <name_ua>Подушка для подорожей TP01-Burgundy</name_ua>
         <price>340</price>
@@ -16435,7 +16435,7 @@
         <param name="Матеріал коліс">Поліуретан</param>
       </offer>
       <offer id="HIMAWARI-XS-Black" available="true">
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <name_ru>Рюкзак для лоукоста 17л черный (HIMAWARI-XS-Black)</name_ru>
         <name_ua>Рюкзак для лоукосту 17л чорний (HIMAWARI-XS-Black)</name_ua>
         <price>1495</price>
