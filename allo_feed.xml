@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-03 12:16">
+<yml_catalog date="2026-12-04 00:16">
 <shop>
 <name>Sklad Valiz</name>
 <company>Sklad Valiz</company>
@@ -3173,6 +3173,40 @@
 <country_of_origin>Франція</country_of_origin>
 <param name="Колір">Зелёный</param>
 <param name="Тип">Валізи</param>
+<param name="Матеріал">Поліпропілен</param>
+<param name="Кількість коліс">4 колеса</param>
+<param name="Замок">З ключем / Кодовий</param>
+<param name="Розмір">Комплект</param>
+<param name="Країна виробник">Франція</param>
+<param name="Особливості">Висувна ручка</param>
+<param name="Тип коліс">Поворотні</param>
+<param name="Підходить для ручної поклажі">Ні</param>
+<param name="Стан">Новий</param>
+</offer>
+<offer id="33703-Set-Grey" available="true" group_id="33703-Set-Grey">
+<url>https://sklad-valiz.com.ua/nabir-valiz-z-polipropilenu-snowball-33703-3-v-1-siryi-33703-set-grey/</url>
+<salePrice>7240</salePrice>
+<price>8550</price>
+<currencyId>UAH</currencyId>
+<categoryId>4134</categoryId>
+<picture>https://sklad-valiz.com.ua/content/images/29/53422019876185_+41e0f1b97c.jpg</picture>
+<picture>https://sklad-valiz.com.ua/content/images/29/23131071286216_+22ac6be61c.jpg</picture>
+<picture>https://sklad-valiz.com.ua/content/images/29/45882327116178_+4039d37c91.jpg</picture>
+<picture>https://sklad-valiz.com.ua/content/images/29/18008356248658_+905317b700.jpg</picture>
+<picture>https://sklad-valiz.com.ua/content/images/29/67462826185386_+c29f319f6f.jpg</picture>
+<picture>https://sklad-valiz.com.ua/content/images/29/28962300658948_+df2cde8a05.jpg</picture>
+<picture>https://sklad-valiz.com.ua/content/images/29/57037776299373_+17e6eb870d.jpg</picture>
+<pickup>false</pickup>
+<delivery>true</delivery>
+<name>Набор чемоданов из полипропилена Snowball 33703 3 в 1 серый (33703-Set-Grey)</name>
+<name_ua>Набір валіз з поліпропілену Snowball 33703 3 в 1 сірий (33703-Set-Grey)</name_ua>
+<vendor>Snowball</vendor>
+<vendorCode>33703-Set-Grey</vendorCode>
+<description>Валізи Snowball 33703 виготовлені з міцного та гнучкого матеріалу, який витримує удари й навантаження та не тріскається навіть при неповному завантаженні. Усі моделі оснащені поворотними колесами 360 &amp;deg; , кодовим замком для захисту речей та продуманим внутрішнім простором із фіксаторами багажу. Розмір S - компактний варіант для коротких поїздок на 3-5 днів. Підходить для авіаперельотів як ручна поклажа, а також для подорожей потягом, автобусом чи автомобілем. Вага завантаження 12-15 кг. Розмір M - універсальний варіант для поїздок на 5-10 днів. Оптимальний для авіаперельотів як багаж, а також для подорожей потягом, автобусом чи автомобілем. Оснащений безшумними колесами для комфортного переміщення. Вага завантаження 18-20кг. Розмір L - максимально місткий варіант для подорожей від 10 днів та сімейних поїздок. Призначений для перевезення в багажному відділенні, а також підходить для потягів, автобусів та автомобілів. Посилені колеса забезпечують легке керування важким багажем. Вага завантаження 22-25кг.</description>
+<description_ua>Валізи Snowball 33703 виготовлені з міцного та гнучкого матеріалу, який витримує удари й навантаження та не тріскається навіть при неповному завантаженні. Усі моделі оснащені поворотними колесами 360 &amp;deg; , кодовим замком для захисту речей та продуманим внутрішнім простором із фіксаторами багажу. Розмір S - компактний варіант для коротких поїздок на 3-5 днів. Підходить для авіаперельотів як ручна поклажа, а також для подорожей потягом, автобусом чи автомобілем. Вага завантаження 12-15 кг. Розмір M - універсальний варіант для поїздок на 5-10 днів. Оптимальний для авіаперельотів як багаж, а також для подорожей потягом, автобусом чи автомобілем. Оснащений безшумними колесами для комфортного переміщення. Вага завантаження 18-20кг. Розмір L - максимально місткий варіант для подорожей від 10 днів та сімейних поїздок. Призначений для перевезення в багажному відділенні, а також підходить для потягів, автобусів та автомобілів. Посилені колеса забезпечують легке керування важким багажем. Вага завантаження 22-25кг.</description_ua>
+<country_of_origin>Франція</country_of_origin>
+<param name="Колір">Сірий</param>
+<param name="Тип">Комплект чемоданов</param>
 <param name="Матеріал">Поліпропілен</param>
 <param name="Кількість коліс">4 колеса</param>
 <param name="Замок">З ключем / Кодовий</param>
@@ -13192,40 +13226,6 @@
 <param name="Підходить для ручної поклажі">Ні</param>
 <param name="Стан">Новий</param>
 </offer>
-<offer id="33703-Set-Grey" available="false" group_id="33703-Set-Grey">
-<url>https://sklad-valiz.com.ua/nabir-valiz-z-polipropilenu-snowball-33703-3-v-1-siryi-33703-set-grey/</url>
-<salePrice>7240</salePrice>
-<price>8550</price>
-<currencyId>UAH</currencyId>
-<categoryId>4134</categoryId>
-<picture>https://sklad-valiz.com.ua/content/images/29/53422019876185_+41e0f1b97c.jpg</picture>
-<picture>https://sklad-valiz.com.ua/content/images/29/23131071286216_+22ac6be61c.jpg</picture>
-<picture>https://sklad-valiz.com.ua/content/images/29/45882327116178_+4039d37c91.jpg</picture>
-<picture>https://sklad-valiz.com.ua/content/images/29/18008356248658_+905317b700.jpg</picture>
-<picture>https://sklad-valiz.com.ua/content/images/29/67462826185386_+c29f319f6f.jpg</picture>
-<picture>https://sklad-valiz.com.ua/content/images/29/28962300658948_+df2cde8a05.jpg</picture>
-<picture>https://sklad-valiz.com.ua/content/images/29/57037776299373_+17e6eb870d.jpg</picture>
-<pickup>false</pickup>
-<delivery>true</delivery>
-<name>Набор чемоданов из полипропилена Snowball 33703 3 в 1 серый (33703-Set-Grey)</name>
-<name_ua>Набір валіз з поліпропілену Snowball 33703 3 в 1 сірий (33703-Set-Grey)</name_ua>
-<vendor>Snowball</vendor>
-<vendorCode>33703-Set-Grey</vendorCode>
-<description>Валізи Snowball 33703 виготовлені з міцного та гнучкого матеріалу, який витримує удари й навантаження та не тріскається навіть при неповному завантаженні. Усі моделі оснащені поворотними колесами 360 &amp;deg; , кодовим замком для захисту речей та продуманим внутрішнім простором із фіксаторами багажу. Розмір S - компактний варіант для коротких поїздок на 3-5 днів. Підходить для авіаперельотів як ручна поклажа, а також для подорожей потягом, автобусом чи автомобілем. Вага завантаження 12-15 кг. Розмір M - універсальний варіант для поїздок на 5-10 днів. Оптимальний для авіаперельотів як багаж, а також для подорожей потягом, автобусом чи автомобілем. Оснащений безшумними колесами для комфортного переміщення. Вага завантаження 18-20кг. Розмір L - максимально місткий варіант для подорожей від 10 днів та сімейних поїздок. Призначений для перевезення в багажному відділенні, а також підходить для потягів, автобусів та автомобілів. Посилені колеса забезпечують легке керування важким багажем. Вага завантаження 22-25кг.</description>
-<description_ua>Валізи Snowball 33703 виготовлені з міцного та гнучкого матеріалу, який витримує удари й навантаження та не тріскається навіть при неповному завантаженні. Усі моделі оснащені поворотними колесами 360 &amp;deg; , кодовим замком для захисту речей та продуманим внутрішнім простором із фіксаторами багажу. Розмір S - компактний варіант для коротких поїздок на 3-5 днів. Підходить для авіаперельотів як ручна поклажа, а також для подорожей потягом, автобусом чи автомобілем. Вага завантаження 12-15 кг. Розмір M - універсальний варіант для поїздок на 5-10 днів. Оптимальний для авіаперельотів як багаж, а також для подорожей потягом, автобусом чи автомобілем. Оснащений безшумними колесами для комфортного переміщення. Вага завантаження 18-20кг. Розмір L - максимально місткий варіант для подорожей від 10 днів та сімейних поїздок. Призначений для перевезення в багажному відділенні, а також підходить для потягів, автобусів та автомобілів. Посилені колеса забезпечують легке керування важким багажем. Вага завантаження 22-25кг.</description_ua>
-<country_of_origin>Франція</country_of_origin>
-<param name="Колір">Сірий</param>
-<param name="Тип">Комплект чемоданов</param>
-<param name="Матеріал">Поліпропілен</param>
-<param name="Кількість коліс">4 колеса</param>
-<param name="Замок">З ключем / Кодовий</param>
-<param name="Розмір">Комплект</param>
-<param name="Країна виробник">Франція</param>
-<param name="Особливості">Висувна ручка</param>
-<param name="Тип коліс">Поворотні</param>
-<param name="Підходить для ручної поклажі">Ні</param>
-<param name="Стан">Новий</param>
-</offer>
 <offer id="43803-Set-Black" available="false" group_id="43803-Set-Black">
 <url>https://sklad-valiz.com.ua/nabir-valiz-z-polipropilenu-snowball-43803-3-v-1-chornyi-43803-set-black/</url>
 <salePrice>8970</salePrice>
@@ -14940,7 +14940,7 @@
 <param name="Підходить для ручної поклажі">Ні</param>
 <param name="Стан">Новий</param>
 </offer>
-<offer id="MUR01-L-Champagne" available="false" group_id="MUR01-L-Champagne">
+<offer id="MUR01-L-Champagne" available="true" group_id="MUR01-L-Champagne">
 <url>https://sklad-valiz.com.ua/valiza-wings-mur01-velyka-95l-shampan-mur01-l-champagne/</url>
 <price>3550</price>
 <currencyId>UAH</currencyId>
