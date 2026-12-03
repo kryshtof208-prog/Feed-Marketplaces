@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-03T06:06:13.110Z">
+<yml_catalog date="2026-12-03T22:06:13.348Z">
   <shop>
     <categories>
       <category id="1061" portal_id="Чемоданы">Валізи</category>
@@ -152,7 +152,7 @@
         <param name="Матеріал коліс">Поліуретан</param>
       </offer>
       <offer id="53103-M-Gray" available="true">
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <name_ru>Чемодан из полипропилена Madisson 53103 средний 65л серый (53103-M-Gray)</name_ru>
         <name_ua>Валіза з поліпропілену Madisson 53103 середня 65л сіра (53103-M-Gray)</name_ua>
         <price>2350</price>
@@ -881,7 +881,7 @@
         <param name="Матеріал коліс">Поліуретан</param>
       </offer>
       <offer id="HIMAWARI-XS-Gray" available="true">
-        <quantity_in_stock>8</quantity_in_stock>
+        <quantity_in_stock>7</quantity_in_stock>
         <name_ru>Рюкзак для лоукоста 17л серый (HIMAWARI-XS-Gray)</name_ru>
         <name_ua>Рюкзак для лоукосту 17л сірий (HIMAWARI-XS-Gray)</name_ua>
         <price>1595</price>
@@ -950,7 +950,7 @@
         <param name="Тип закриття">На блискавці</param>
       </offer>
       <offer id="53103-Set-Gray" available="true">
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <name_ru>Набор чемоданов из полипропилена Madisson 53103 3 в 1 серый (53103-Set-Gray)</name_ru>
         <name_ua>Набір валіз з поліпропілену Madisson 53103 3 в 1 сірий (53103-Set-Gray)</name_ua>
         <price>5625</price>
@@ -978,7 +978,7 @@
         <param name="Матеріал коліс">Поліуретан</param>
       </offer>
       <offer id="53103-Set-Champagne" available="true">
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <name_ru>Набор чемоданов из полипропилена Madisson 53103 3 в 1 шампань (53103-Set-Champagne)</name_ru>
         <name_ua>Набір валіз з поліпропілену Madisson 53103 3 в 1 шампань (53103-Set-Champagne)</name_ua>
         <price>5625</price>
@@ -1364,7 +1364,7 @@
         <param name="Матеріал коліс">Поліуретан</param>
       </offer>
       <offer id="2011-XS-Champagne" available="true">
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>5</quantity_in_stock>
         <name_ru>Чемодан для лоукоста Wings 2011 мини 28л шампань (2011-XS-Champagne)</name_ru>
         <name_ua>Валіза для лоукосту Wings 2011 міні 28л шампань (2011-XS-Champagne)</name_ua>
         <price>1200</price>
@@ -1812,7 +1812,7 @@
         <param name="Стать">Унісекс</param>
       </offer>
       <offer id="NPC-Fuchsia-M" available="true">
-        <quantity_in_stock>10</quantity_in_stock>
+        <quantity_in_stock>9</quantity_in_stock>
         <name_ru>Чехол для чемодана неопрен фуксия NPC-Fuchsia-M</name_ru>
         <name_ua>Чохол для валізи неопрен фуксія NPC-Fuchsia-M</name_ua>
         <price>600</price>
@@ -1829,7 +1829,7 @@
         <param name="Тип закриття">На блискавці</param>
       </offer>
       <offer id="NPC-Dark-Green-M" available="true">
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <name_ru>Чехол для чемодана неопрен темно-зеленый NPC-Dark-Green-M</name_ru>
         <name_ua>Чохол для валізи неопрен темно-зелений NPC-Dark-Green-M</name_ua>
         <price>600</price>
@@ -2623,7 +2623,7 @@
         <param name="Матеріал коліс">Поліуретан</param>
       </offer>
       <offer id="51304-L-Gray" available="true">
-        <quantity_in_stock>10</quantity_in_stock>
+        <quantity_in_stock>9</quantity_in_stock>
         <name_ru>Чемодан с расширением Snowball 51304 большой 105л серый (51304-L-Gray)</name_ru>
         <name_ua>Валіза з розширенням Snowball 51304 велика 105л сіра (51304-L-Gray)</name_ua>
         <price>2450</price>
@@ -2818,7 +2818,7 @@
         <param name="Матеріал коліс">Поліуретан</param>
       </offer>
       <offer id="33703-Set-Champagne" available="true">
-        <quantity_in_stock>6</quantity_in_stock>
+        <quantity_in_stock>5</quantity_in_stock>
         <name_ru>Набор чемоданов из полипропилена Snowball 33703 3 в 1 шампань (33703-Set-Champagne)</name_ru>
         <name_ua>Набір валіз з поліпропілену Snowball 33703 3 в 1 шампань (33703-Set-Champagne)</name_ua>
         <price>7240</price>
@@ -2893,6 +2893,34 @@
         <picture>https://sklad-valiz.com.ua/content/images/27/51583140149082_+22036ed045.jpg</picture>
         <param name="Колір">Зелёный</param>
         <param name="Тип">Валізи</param>
+        <param name="Матеріал корпусу">Поліпропілен</param>
+        <param name="Стать">Унісекс</param>
+        <param name="Кількість коліс">4 шт</param>
+        <param name="Вбудований замок">Кодовий</param>
+        <param name="Тип закриття">На блискавці</param>
+        <param name="Корпус">Жорсткий</param>
+        <param name="Матеріал коліс">Поліуретан</param>
+      </offer>
+      <offer id="33703-Set-Grey" available="true">
+        <quantity_in_stock>1</quantity_in_stock>
+        <name_ru>Набор чемоданов из полипропилена Snowball 33703 3 в 1 серый (33703-Set-Grey)</name_ru>
+        <name_ua>Набір валіз з поліпропілену Snowball 33703 3 в 1 сірий (33703-Set-Grey)</name_ua>
+        <price>7240</price>
+        <old_price>8550</old_price>
+        <categoryId>1061</categoryId>
+        <vendor>Snowball</vendor>
+        <country>Франція</country>
+        <description_ru>Набор чемоданов из полипропилена Snowball 33703 3 в 1 серый (33703-Set-Grey)</description_ru>
+        <description_ua>Валізи Snowball 33703 виготовлені з міцного та гнучкого матеріалу, який витримує удари й навантаження та не тріскається навіть при неповному завантаженні. Усі моделі оснащені поворотними колесами 360°, кодовим замком для захисту речей та продуманим внутрішнім простором із фіксаторами багажу. Розмір S - компактний варіант для коротких поїздок на 3-5 днів. Підходить для авіаперельотів як ручна поклажа, а також для подорожей потягом, автобусом чи автомобілем. Вага завантаження 12-15 кг. Розмір M - універсальний варіант для поїздок на 5-10 днів. Оптимальний для авіаперельотів як багаж, а також для подорожей потягом, автобусом чи автомобілем. Оснащений безшумними колесами для комфортного переміщення. Вага завантаження 18-20кг. Розмір L - максимально місткий варіант для подорожей від 10 днів та сімейних поїздок. Призначений для перевезення в багажному відділенні, а також підходить для потягів, автобусів та автомобілів. Посилені колеса забезпечують легке керування важким багажем. Вага завантаження 22-25кг.</description_ua>
+        <picture>https://sklad-valiz.com.ua/content/images/29/53422019876185_+41e0f1b97c.jpg</picture>
+        <picture>https://sklad-valiz.com.ua/content/images/29/23131071286216_+22ac6be61c.jpg</picture>
+        <picture>https://sklad-valiz.com.ua/content/images/29/45882327116178_+4039d37c91.jpg</picture>
+        <picture>https://sklad-valiz.com.ua/content/images/29/18008356248658_+905317b700.jpg</picture>
+        <picture>https://sklad-valiz.com.ua/content/images/29/67462826185386_+c29f319f6f.jpg</picture>
+        <picture>https://sklad-valiz.com.ua/content/images/29/28962300658948_+df2cde8a05.jpg</picture>
+        <picture>https://sklad-valiz.com.ua/content/images/29/57037776299373_+17e6eb870d.jpg</picture>
+        <param name="Колір">Серый</param>
+        <param name="Тип">Набори валіз</param>
         <param name="Матеріал корпусу">Поліпропілен</param>
         <param name="Стать">Унісекс</param>
         <param name="Кількість коліс">4 шт</param>
@@ -3000,7 +3028,7 @@
         <param name="Матеріал коліс">Поліуретан</param>
       </offer>
       <offer id="2204-XS-SpiderMan" available="true">
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <name_ru>Детский чемодан 2204 мини 28л голубой (2204-XS-SpiderMan)</name_ru>
         <name_ua>Дитяча валіза 2204 міні 28л блакитна (2204-XS-SpiderMan)</name_ua>
         <price>2227</price>
@@ -3168,7 +3196,7 @@
         <param name="Матеріал коліс">Поліуретан</param>
       </offer>
       <offer id="2204-XS-Hello-Kitty" available="true">
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <name_ru>Детский чемодан 2204 мини 22л розовый (2204-XS-Hello-Kitty)</name_ru>
         <name_ua>Дитяча валіза 2204 міні 22л рожева (2204-XS-Hello-Kitty)</name_ua>
         <price>2035</price>
@@ -3936,7 +3964,7 @@
         <param name="Корпус">М'який</param>
       </offer>
       <offer id="6018-BC-Burgundy" available="true">
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>6</quantity_in_stock>
         <name_ru>Кейс для чемоданов Wings 6018-ВС 8л бордовый (6018-BC-Burgundy)</name_ru>
         <name_ua>Кейс для валіз Wings 6018-ВС 8л бордовий (6018-BC-Burgundy)</name_ua>
         <price>744</price>
@@ -3985,7 +4013,7 @@
         <param name="Матеріал коліс">Поліуретан</param>
       </offer>
       <offer id="PHX01-S-Blue" available="true">
-        <quantity_in_stock>7</quantity_in_stock>
+        <quantity_in_stock>8</quantity_in_stock>
         <name_ru>Чемодан для ручной клади Wings PHX01 малый 38л синий (PHX01-S-Blue)</name_ru>
         <name_ua>Валіза для ручної поклажі Wings PHX01 мала 38л синя (PHX01-S-Blue)</name_ua>
         <price>1700</price>
@@ -4069,7 +4097,7 @@
         <param name="Матеріал коліс">Поліуретан</param>
       </offer>
       <offer id="PHX01-M-Blue" available="true">
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <name_ru>Чемодан из полипропилена Wings PHX01 средний 60л синий (PHX01-M-Blue)</name_ru>
         <name_ua>Валіза з поліпропілену Wings PHX01 середня 60л синя (PHX01-M-Blue)</name_ua>
         <price>2200</price>
@@ -4394,7 +4422,7 @@
         <param name="Матеріал коліс">Поліуретан</param>
       </offer>
       <offer id="65903-S-Light-blue" available="true">
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>7</quantity_in_stock>
         <name_ru>Чемодан с расширением Carbon 65903 малый 39л голубой (65903-S-Light-blue)</name_ru>
         <name_ua>Валіза з розширенням Carbon 65903 мала 39л блакитна (65903-S-Light-blue)</name_ua>
         <price>1750</price>
@@ -4786,7 +4814,7 @@
         <param name="Матеріал коліс">Поліуретан</param>
       </offer>
       <offer id="1403-L-Champagne" available="true">
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <name_ru>Чемодан из полипропилена Carbon 1403 большой 98л шампань (1403-L-Champagne)</name_ru>
         <name_ua>Валіза з поліпропілену Carbon 1403 велика 98л шампань (1403-L-Champagne)</name_ua>
         <price>2200</price>
@@ -5133,7 +5161,7 @@
         <param name="Матеріал коліс">Поліуретан</param>
       </offer>
       <offer id="PHX01-L-Yellow" available="true">
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <name_ru>Чемодан из полипропилена Wings PHX01 большой 95л желтый (PHX01-L-Yellow)</name_ru>
         <name_ua>Валіза з поліпропілену Wings PHX01 велика 95л жовта (PHX01-L-Yellow)</name_ua>
         <price>2300</price>
@@ -6104,7 +6132,7 @@
         <param name="Матеріал коліс">Поліуретан</param>
       </offer>
       <offer id="PHX01-M-Dark-green" available="true">
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <name_ru>Чемодан из полипропилена Wings PHX01 средний 60л темно-зеленый (PHX01-М-Dark-green)</name_ru>
         <name_ua>Валіза з поліпропілену Wings PHX01 середня 60л темно-зелена (PHX01-М-Dark-green)</name_ua>
         <price>2200</price>
@@ -6132,7 +6160,7 @@
         <param name="Матеріал коліс">Поліуретан</param>
       </offer>
       <offer id="PHX01-L-Dark-green" available="true">
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <name_ru>Чемодан из полипропилена Wings PHX01 большой 95л темно-зеленый (PHX01-L-Dark-green)</name_ru>
         <name_ua>Валіза з поліпропілену Wings PHX01 велика 95л темно-зелена (PHX01-L-Dark-green)</name_ua>
         <price>2300</price>
@@ -6216,7 +6244,7 @@
         <param name="Матеріал коліс">Поліуретан</param>
       </offer>
       <offer id="2504-L-Blue" available="true">
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <name_ru>Чемодан с расширением Wings 2504 большой 97л синий (2504-L-Blue)</name_ru>
         <name_ua>Валіза з розширенням Wings 2504 велика 97л синя (2504-L-Blue)</name_ua>
         <price>2850</price>
@@ -6380,7 +6408,7 @@
         <param name="Матеріал коліс">Поліуретан</param>
       </offer>
       <offer id="131-S-Champagne" available="true">
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <name_ru>Чемодан для ручной клади Fashion 131 малый 35л шампань (131-S-Champagne)</name_ru>
         <name_ua>Валіза для ручної поклажі Fashion 131 мала 35л шампань (131-S-Champagne)</name_ua>
         <price>1600</price>
@@ -6408,7 +6436,7 @@
         <param name="Матеріал коліс">Поліуретан</param>
       </offer>
       <offer id="131-M-Champagne" available="true">
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <name_ru>Чемодан из полипропилена Fashion 131 средний 62л шампань (131-M-Champagne)</name_ru>
         <name_ua>Валіза з поліпропілену Fashion 131 середня 62л шампань (131-M-Champagne)</name_ua>
         <price>2050</price>
@@ -6436,7 +6464,7 @@
         <param name="Матеріал коліс">Поліуретан</param>
       </offer>
       <offer id="131-L-Champagne" available="true">
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <name_ru>Чемодан из полипропилена Fashion 131 большой 92л шампань (131-L-Champagne)</name_ru>
         <name_ua>Валіза з поліпропілену Fashion 131 велика 92л шампань (131-L-Champagne)</name_ua>
         <price>2200</price>
@@ -6464,7 +6492,7 @@
         <param name="Матеріал коліс">Поліуретан</param>
       </offer>
       <offer id="131-Set-Champagne" available="true">
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <name_ru>Набор чемоданов из полипропилена Fashion 131 3 в 1 шампань (131-Set-Champagne)</name_ru>
         <name_ua>Набір валіз з поліпропілену Fashion 131 3 в 1 шампань (131-Set-Champagne)</name_ua>
         <price>4960</price>
@@ -11520,34 +11548,6 @@
         <param name="Корпус">Жорсткий</param>
         <param name="Матеріал коліс">Поліуретан</param>
       </offer>
-      <offer id="33703-Set-Grey" available="false">
-        <quantity_in_stock>0</quantity_in_stock>
-        <name_ru>Набор чемоданов из полипропилена Snowball 33703 3 в 1 серый (33703-Set-Grey)</name_ru>
-        <name_ua>Набір валіз з поліпропілену Snowball 33703 3 в 1 сірий (33703-Set-Grey)</name_ua>
-        <price>7240</price>
-        <old_price>8550</old_price>
-        <categoryId>1061</categoryId>
-        <vendor>Snowball</vendor>
-        <country>Франція</country>
-        <description_ru>Набор чемоданов из полипропилена Snowball 33703 3 в 1 серый (33703-Set-Grey)</description_ru>
-        <description_ua>Валізи Snowball 33703 виготовлені з міцного та гнучкого матеріалу, який витримує удари й навантаження та не тріскається навіть при неповному завантаженні. Усі моделі оснащені поворотними колесами 360°, кодовим замком для захисту речей та продуманим внутрішнім простором із фіксаторами багажу. Розмір S - компактний варіант для коротких поїздок на 3-5 днів. Підходить для авіаперельотів як ручна поклажа, а також для подорожей потягом, автобусом чи автомобілем. Вага завантаження 12-15 кг. Розмір M - універсальний варіант для поїздок на 5-10 днів. Оптимальний для авіаперельотів як багаж, а також для подорожей потягом, автобусом чи автомобілем. Оснащений безшумними колесами для комфортного переміщення. Вага завантаження 18-20кг. Розмір L - максимально місткий варіант для подорожей від 10 днів та сімейних поїздок. Призначений для перевезення в багажному відділенні, а також підходить для потягів, автобусів та автомобілів. Посилені колеса забезпечують легке керування важким багажем. Вага завантаження 22-25кг.</description_ua>
-        <picture>https://sklad-valiz.com.ua/content/images/29/53422019876185_+41e0f1b97c.jpg</picture>
-        <picture>https://sklad-valiz.com.ua/content/images/29/23131071286216_+22ac6be61c.jpg</picture>
-        <picture>https://sklad-valiz.com.ua/content/images/29/45882327116178_+4039d37c91.jpg</picture>
-        <picture>https://sklad-valiz.com.ua/content/images/29/18008356248658_+905317b700.jpg</picture>
-        <picture>https://sklad-valiz.com.ua/content/images/29/67462826185386_+c29f319f6f.jpg</picture>
-        <picture>https://sklad-valiz.com.ua/content/images/29/28962300658948_+df2cde8a05.jpg</picture>
-        <picture>https://sklad-valiz.com.ua/content/images/29/57037776299373_+17e6eb870d.jpg</picture>
-        <param name="Колір">Серый</param>
-        <param name="Тип">Набори валіз</param>
-        <param name="Матеріал корпусу">Поліпропілен</param>
-        <param name="Стать">Унісекс</param>
-        <param name="Кількість коліс">4 шт</param>
-        <param name="Вбудований замок">Кодовий</param>
-        <param name="Тип закриття">На блискавці</param>
-        <param name="Корпус">Жорсткий</param>
-        <param name="Матеріал коліс">Поліуретан</param>
-      </offer>
       <offer id="43803-Set-Black" available="false">
         <quantity_in_stock>0</quantity_in_stock>
         <name_ru>Набор чемоданов из полипропилена Snowball 43803 3 в 1 черный (43803-Set-Black)</name_ru>
@@ -12646,7 +12646,7 @@
         <param name="Матеріал коліс">Поліуретан</param>
       </offer>
       <offer id="33703-L-Champagne" available="true">
-        <quantity_in_stock>18</quantity_in_stock>
+        <quantity_in_stock>17</quantity_in_stock>
         <name_ru>Чемодан из полипропилена Snowball 33703 большой 101л шампань (33703-L-Champagne)</name_ru>
         <name_ua>Валіза з поліпропілену Snowball 33703 велика 101л шампань (33703-L-Champagne)</name_ua>
         <price>3150</price>
@@ -13059,8 +13059,8 @@
         <param name="Корпус">Жорсткий</param>
         <param name="Матеріал коліс">Поліуретан</param>
       </offer>
-      <offer id="MUR01-L-Champagne" available="false">
-        <quantity_in_stock>0</quantity_in_stock>
+      <offer id="MUR01-L-Champagne" available="true">
+        <quantity_in_stock>1</quantity_in_stock>
         <name_ru>Чемодан Wings MUR01 большой 95л шампань (MUR01-L-Champagne)</name_ru>
         <name_ua>Валіза Wings MUR01 велика 95л шампань (MUR01-L-Champagne)</name_ua>
         <price>3550</price>
@@ -13170,7 +13170,7 @@
         <param name="Матеріал коліс">Поліуретан</param>
       </offer>
       <offer id="33703-M-Black" available="true">
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <name_ru>Чемодан с полипропилена Snowball 33703 средний 69л черный (33703-M-Black)</name_ru>
         <name_ua>Валіза з поліпропілену Snowball 33703 середня 69л чорна (33703-M-Black)</name_ua>
         <price>3100</price>
@@ -13254,7 +13254,7 @@
         <param name="Матеріал коліс">Поліуретан</param>
       </offer>
       <offer id="33703-M-Champagne" available="true">
-        <quantity_in_stock>6</quantity_in_stock>
+        <quantity_in_stock>5</quantity_in_stock>
         <name_ru>Чемодан из полипропилена Snowball 33703 средний 69л шампань (33703-М-Champagne)</name_ru>
         <name_ua>Валіза з поліпропілену Snowball 33703 середня 69л шампань (33703-М-Champagne)</name_ua>
         <price>3100</price>
@@ -14802,7 +14802,7 @@
         <param name="Корпус">Жорсткий</param>
       </offer>
       <offer id="0508-BC-Champagne-S" available="true">
-        <quantity_in_stock>24</quantity_in_stock>
+        <quantity_in_stock>25</quantity_in_stock>
         <name_ru>Кейс для чемоданов Carbon 0508-BC малый 13л шампань (0508-BC-Champagne-S)</name_ru>
         <name_ua>Кейс для валіз Carbon 0508-BC малий 13л шампань (0508-BC-Champagne-S)</name_ua>
         <price>750</price>
@@ -14953,7 +14953,7 @@
         <param name="Тип закриття">На блискавці</param>
       </offer>
       <offer id="NPC-Black-L" available="true">
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <name_ru>Чехол для чемодана неопрен NPC-Black-L</name_ru>
         <name_ua>Чохол для валізи неопрен NPC-Black-L</name_ua>
         <price>600</price>
@@ -15289,7 +15289,7 @@
         <param name="Тип закриття">На блискавці</param>
       </offer>
       <offer id="NPC-Blue-M" available="true">
-        <quantity_in_stock>7</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <name_ru>Чехол для чемодана неопрен синий NPC-Blue-M</name_ru>
         <name_ua>Чохол для валізи неопрен синій NPC-Blue-M</name_ua>
         <price>600</price>
@@ -15481,7 +15481,7 @@
         <param name="Тип">Органайзер</param>
       </offer>
       <offer id="TP01-Grey" available="true">
-        <quantity_in_stock>33</quantity_in_stock>
+        <quantity_in_stock>31</quantity_in_stock>
         <name_ru>Подушка для путешествий TP01-Grey</name_ru>
         <name_ua>Подушка для подорожей TP01-Grey</name_ua>
         <price>340</price>
@@ -15546,7 +15546,7 @@
         <param name="Тип">Подушка</param>
       </offer>
       <offer id="OI01-Grey" available="true">
-        <quantity_in_stock>7</quantity_in_stock>
+        <quantity_in_stock>6</quantity_in_stock>
         <name_ru>Подушка-рогалик для путешествий серая OI01-Grey</name_ru>
         <name_ua>Подушка-рогалик для подорожей сіра OI01-Grey</name_ua>
         <price>500</price>
@@ -15587,7 +15587,7 @@
         <param name="Матеріал корпусу">Поліестер</param>
       </offer>
       <offer id="ORG7-Beige" available="true">
-        <quantity_in_stock>7</quantity_in_stock>
+        <quantity_in_stock>6</quantity_in_stock>
         <name_ru>Комплект органайзеров бежевый ORG7-Beige</name_ru>
         <name_ua>Комплект органайзерів бежевий ORG7-Beige</name_ua>
         <price>570</price>
@@ -16768,7 +16768,7 @@
         <param name="Корпус">М'який</param>
       </offer>
       <offer id="SKU823-BC-Grey" available="true">
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <name_ru>Дорожная сумка SKU823 67л серая (SKU823-BC-Grey)</name_ru>
         <name_ua>Дорожня сумка SKU823 67л сіра (SKU823-BC-Grey)</name_ua>
         <price>1800</price>
