@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-19T22:06:13.102Z">
+<yml_catalog date="2026-12-20T06:06:13.023Z">
   <shop>
     <categories>
       <category id="1061" portal_id="Чемоданы">Валізи</category>
@@ -606,26 +606,6 @@
         <param name="Об'єм">Маленькі (до 50 л)</param>
         <param name="Тип закриття">На блискавці</param>
       </offer>
-      <offer id="HIMAWARI-XS-Blue" available="false">
-        <quantity_in_stock>0</quantity_in_stock>
-        <name_ru>Рюкзак для лоукоста 17л синий (HIMAWARI-XS-Blue)</name_ru>
-        <name_ua>Рюкзак для лоукосту 17л синій (HIMAWARI-XS-Blue)</name_ua>
-        <price>1595</price>
-        <categoryId>1089</categoryId>
-        <vendor>HIMAWARI</vendor>
-        <country>Япония</country>
-        <description_ru>Рюкзак для лоукоста 17л синий (HIMAWARI-XS-Blue)</description_ru>
-        <description_ua>Рюкзак для лоукосту HIMAWARI - це ідеальне поєднання стилю та функціональності для тих, хто постійно в русі. Завдяки вшитому дротовому каркасу основне відділення тримає форму, що дозволяє миттєво знайти потрібну річ. Ваші гаджети та дрібниці будуть впорядковані у продуманих кишенях, включаючи захисне місце для ноутбука до 14,1. Міцний водонепроникний нейлон надійно захистить вміст від раптового дощу, а вбудований USB-порт дозволить заряджати телефон прямо на ходу. Особлива конструкція з верхньою ручкою дає змогу використовувати рюкзак як сумку. Крім того, подорожі стануть комфортнішими завдяки спеціальному кріпленню на валізу. Вага завантаження 5-7кг.</description_ua>
-        <picture>https://sklad-valiz.com.ua/content/images/27/riukzak-dlia-ruchnoi-poklazhi-himawari-17l-synii-himawari-xs-blue-92293649144052_+73619321de.png</picture>
-        <param name="Колір">Синий</param>
-        <param name="Тип">Рюкзак</param>
-        <param name="Матеріал корпусу">Нейлон</param>
-        <param name="Стать">Унісекс</param>
-        <param name="Кількість коліс">Без колес</param>
-        <param name="Вбудований замок">Без замку</param>
-        <param name="Об'єм">Маленькі (до 50 л)</param>
-        <param name="Тип закриття">На блискавці</param>
-      </offer>
       <offer id="TL096339-20-XS-Blue" available="false">
         <quantity_in_stock>0</quantity_in_stock>
         <name_ru>Рюкзак с креплением к чемодану 12л синий (TL096339-20-XS-Blue)</name_ru>
@@ -984,27 +964,6 @@
         <param name="Кількість коліс">4 шт</param>
         <param name="Вбудований замок">Кодовий</param>
         <param name="Об'єм">Гігантські (більше 100 л)</param>
-        <param name="Тип закриття">На блискавці</param>
-        <param name="Корпус">Жорсткий</param>
-        <param name="Матеріал коліс">Поліуретан</param>
-      </offer>
-      <offer id="004-XS-Fuchsia" available="false">
-        <quantity_in_stock>0</quantity_in_stock>
-        <name_ru>Чемодан для лоукоста Easy Move мини 20л фуксия (004-XS-Fuchsia)</name_ru>
-        <name_ua>Валіза для лоукосту Easy Move міні 20л фуксія (004-XS-Fuchsia)</name_ua>
-        <price>1700</price>
-        <categoryId>1061</categoryId>
-        <country>Україна</country>
-        <description_ru>Чемодан для лоукоста Easy Move мини 20л фуксия (004-XS-Fuchsia)</description_ru>
-        <description_ua>Валіза для лоукосту Easy Move міні 20л фуксія (004-XS-Fuchsia)</description_ua>
-        <picture>https://sklad-valiz.com.ua/content/images/3/valiza-dlia-loukostu-easy-move-mini-20l-fuksiia-004-xs-fuchsia-41354318259744_+7ae956ac20.jpg</picture>
-        <param name="Колір">Розовый</param>
-        <param name="Тип">Валізи</param>
-        <param name="Матеріал корпусу">ABS-пластик</param>
-        <param name="Стать">Унісекс</param>
-        <param name="Кількість коліс">4 шт</param>
-        <param name="Вбудований замок">Кодовий</param>
-        <param name="Об'єм">Маленькі (до 50 л)</param>
         <param name="Тип закриття">На блискавці</param>
         <param name="Корпус">Жорсткий</param>
         <param name="Матеріал коліс">Поліуретан</param>
@@ -2924,34 +2883,6 @@
         <param name="Кількість коліс">4 шт</param>
         <param name="Вбудований замок">Кодовий</param>
         <param name="Об'єм">Маленькі (до 50 л)</param>
-        <param name="Тип закриття">На блискавці</param>
-        <param name="Корпус">Жорсткий</param>
-        <param name="Матеріал коліс">Поліуретан</param>
-      </offer>
-      <offer id="7898-M-Champagne" available="false">
-        <quantity_in_stock>0</quantity_in_stock>
-        <name_ru>Чемодан с расширением Carbon 7898 средний 67л шампань (7898-M-Champagne)</name_ru>
-        <name_ua>Валіза з розширенням Carbon 7898 середня 67л шампань (7898-M-Champagne)</name_ua>
-        <price>2950</price>
-        <categoryId>1061</categoryId>
-        <vendor>Carbon</vendor>
-        <country>Україна</country>
-        <description_ru>Чемодан с расширением Carbon 7898 средний 67л шампань (7898-M-Champagne)</description_ru>
-        <description_ua>Валіза з розширенням Carbon 7898 в розмірі L - це максимально місткий та надійний варіант великого об&amp;rsquo;єму, який ідеально підходить для тривалих відпусток, тривалих сімейних подорожей або переїздів. Модель розрахована на здачу в багажне відділення авіалайнерів, пропонуючи мандрівникам бездоганний баланс між колосальним корисним простором та продуманою ергономікою.Виготовлений зі 100% поліпропілену, корпус має виняткову гнучкість та міцність: він стійкий до сильних механічних ударів і не тріскається під великими навантаженнями, навіть якщо внутрішній простір заповнений не повністю. Валіза обладнана чотирма подвійними поліуретановими колесами зі плавним обертанням на 360°, що забезпечує абсолютно безшумний рух на будь-яких поверхнях. Додаткові верхня та бічна ручки, а також алюмінієва висувна ручка дозволяють комфортно переносити та котити важкий багаж. Безпеку ваших речей гарантують вологозахищена блискавка, стійка до злому, та інтегрований кодовий замок TSA з функцією митного огляду. Внутрішній простір ергономічно розділений на два глибокі відділи з тканинною перегородкою та еластичними компресійними ременями для надійної фіксації одягу. Головною перевагою моделі є наявність додаткового розширення, що дозволяє суттєво збільшити об&amp;#39;єм. Рекомендована вага завантаження становить до 28 кг.</description_ua>
-        <picture>https://sklad-valiz.com.ua/content/images/28/66043054967016_+abba0f33af.jpg</picture>
-        <picture>https://sklad-valiz.com.ua/content/images/28/23506708443799_+98a6903412.jpg</picture>
-        <picture>https://sklad-valiz.com.ua/content/images/28/92719029357614_+1619c4f6f4.jpg</picture>
-        <picture>https://sklad-valiz.com.ua/content/images/28/47863524980668_+977de288f8.jpg</picture>
-        <picture>https://sklad-valiz.com.ua/content/images/28/70219894396432_+7aac47f702.jpg</picture>
-        <picture>https://sklad-valiz.com.ua/content/images/28/50603749689649_+a2926b3638.jpg</picture>
-        <picture>https://sklad-valiz.com.ua/content/images/28/63312488232534_+ce0027641a.jpg</picture>
-        <param name="Колір">Шампань</param>
-        <param name="Тип">Валізи</param>
-        <param name="Матеріал корпусу">Поліпропілен</param>
-        <param name="Стать">Унісекс</param>
-        <param name="Кількість коліс">4 шт</param>
-        <param name="Вбудований замок">Кодовий</param>
-        <param name="Об'єм">Середні (50 – 89.9 л)</param>
         <param name="Тип закриття">На блискавці</param>
         <param name="Корпус">Жорсткий</param>
         <param name="Матеріал коліс">Поліуретан</param>
@@ -7428,6 +7359,26 @@
         <param name="Корпус">Жорсткий</param>
         <param name="Матеріал коліс">Поліуретан</param>
       </offer>
+      <offer id="HIMAWARI-XS-Blue" available="false">
+        <quantity_in_stock>0</quantity_in_stock>
+        <name_ru>Рюкзак для лоукоста 17л синий (HIMAWARI-XS-Blue)</name_ru>
+        <name_ua>Рюкзак для лоукосту 17л синій (HIMAWARI-XS-Blue)</name_ua>
+        <price>1595</price>
+        <categoryId>1089</categoryId>
+        <vendor>HIMAWARI</vendor>
+        <country>Япония</country>
+        <description_ru>Рюкзак для лоукоста 17л синий (HIMAWARI-XS-Blue)</description_ru>
+        <description_ua>Рюкзак для лоукосту HIMAWARI - це ідеальне поєднання стилю та функціональності для тих, хто постійно в русі. Завдяки вшитому дротовому каркасу основне відділення тримає форму, що дозволяє миттєво знайти потрібну річ. Ваші гаджети та дрібниці будуть впорядковані у продуманих кишенях, включаючи захисне місце для ноутбука до 14,1. Міцний водонепроникний нейлон надійно захистить вміст від раптового дощу, а вбудований USB-порт дозволить заряджати телефон прямо на ходу. Особлива конструкція з верхньою ручкою дає змогу використовувати рюкзак як сумку. Крім того, подорожі стануть комфортнішими завдяки спеціальному кріпленню на валізу. Вага завантаження 5-7кг.</description_ua>
+        <picture>https://sklad-valiz.com.ua/content/images/27/riukzak-dlia-ruchnoi-poklazhi-himawari-17l-synii-himawari-xs-blue-92293649144052_+73619321de.png</picture>
+        <param name="Колір">Синий</param>
+        <param name="Тип">Рюкзак</param>
+        <param name="Матеріал корпусу">Нейлон</param>
+        <param name="Стать">Унісекс</param>
+        <param name="Кількість коліс">Без колес</param>
+        <param name="Вбудований замок">Без замку</param>
+        <param name="Об'єм">Маленькі (до 50 л)</param>
+        <param name="Тип закриття">На блискавці</param>
+      </offer>
       <offer id="22103-XS-Black" available="false">
         <quantity_in_stock>0</quantity_in_stock>
         <name_ru>Рюкзак с креплением к чемодану 24л черный (22103-XS-Black)</name_ru>
@@ -8749,6 +8700,27 @@
         <param name="Кількість коліс">4 шт</param>
         <param name="Вбудований замок">Кодовий</param>
         <param name="Об'єм">Середні (50 – 89.9 л)</param>
+        <param name="Тип закриття">На блискавці</param>
+        <param name="Корпус">Жорсткий</param>
+        <param name="Матеріал коліс">Поліуретан</param>
+      </offer>
+      <offer id="004-XS-Fuchsia" available="false">
+        <quantity_in_stock>0</quantity_in_stock>
+        <name_ru>Чемодан для лоукоста Easy Move мини 20л фуксия (004-XS-Fuchsia)</name_ru>
+        <name_ua>Валіза для лоукосту Easy Move міні 20л фуксія (004-XS-Fuchsia)</name_ua>
+        <price>1700</price>
+        <categoryId>1061</categoryId>
+        <country>Україна</country>
+        <description_ru>Чемодан для лоукоста Easy Move мини 20л фуксия (004-XS-Fuchsia)</description_ru>
+        <description_ua>Валіза для лоукосту Easy Move міні 20л фуксія (004-XS-Fuchsia)</description_ua>
+        <picture>https://sklad-valiz.com.ua/content/images/3/valiza-dlia-loukostu-easy-move-mini-20l-fuksiia-004-xs-fuchsia-41354318259744_+7ae956ac20.jpg</picture>
+        <param name="Колір">Розовый</param>
+        <param name="Тип">Валізи</param>
+        <param name="Матеріал корпусу">ABS-пластик</param>
+        <param name="Стать">Унісекс</param>
+        <param name="Кількість коліс">4 шт</param>
+        <param name="Вбудований замок">Кодовий</param>
+        <param name="Об'єм">Маленькі (до 50 л)</param>
         <param name="Тип закриття">На блискавці</param>
         <param name="Корпус">Жорсткий</param>
         <param name="Матеріал коліс">Поліуретан</param>
@@ -11040,6 +11012,34 @@
         <picture>https://sklad-valiz.com.ua/content/images/27/41592048730848_+772dbce7d8.jpg</picture>
         <picture>https://sklad-valiz.com.ua/content/images/27/55551940489443_+87cae514ea.jpg</picture>
         <param name="Колір">Серый</param>
+        <param name="Тип">Валізи</param>
+        <param name="Матеріал корпусу">Поліпропілен</param>
+        <param name="Стать">Унісекс</param>
+        <param name="Кількість коліс">4 шт</param>
+        <param name="Вбудований замок">Кодовий</param>
+        <param name="Об'єм">Середні (50 – 89.9 л)</param>
+        <param name="Тип закриття">На блискавці</param>
+        <param name="Корпус">Жорсткий</param>
+        <param name="Матеріал коліс">Поліуретан</param>
+      </offer>
+      <offer id="7898-M-Champagne" available="false">
+        <quantity_in_stock>0</quantity_in_stock>
+        <name_ru>Чемодан с расширением Carbon 7898 средний 67л шампань (7898-M-Champagne)</name_ru>
+        <name_ua>Валіза з розширенням Carbon 7898 середня 67л шампань (7898-M-Champagne)</name_ua>
+        <price>2950</price>
+        <categoryId>1061</categoryId>
+        <vendor>Carbon</vendor>
+        <country>Україна</country>
+        <description_ru>Чемодан с расширением Carbon 7898 средний 67л шампань (7898-M-Champagne)</description_ru>
+        <description_ua>Валіза з розширенням Carbon 7898 в розмірі L - це максимально місткий та надійний варіант великого об&amp;rsquo;єму, який ідеально підходить для тривалих відпусток, тривалих сімейних подорожей або переїздів. Модель розрахована на здачу в багажне відділення авіалайнерів, пропонуючи мандрівникам бездоганний баланс між колосальним корисним простором та продуманою ергономікою.Виготовлений зі 100% поліпропілену, корпус має виняткову гнучкість та міцність: він стійкий до сильних механічних ударів і не тріскається під великими навантаженнями, навіть якщо внутрішній простір заповнений не повністю. Валіза обладнана чотирма подвійними поліуретановими колесами зі плавним обертанням на 360°, що забезпечує абсолютно безшумний рух на будь-яких поверхнях. Додаткові верхня та бічна ручки, а також алюмінієва висувна ручка дозволяють комфортно переносити та котити важкий багаж. Безпеку ваших речей гарантують вологозахищена блискавка, стійка до злому, та інтегрований кодовий замок TSA з функцією митного огляду. Внутрішній простір ергономічно розділений на два глибокі відділи з тканинною перегородкою та еластичними компресійними ременями для надійної фіксації одягу. Головною перевагою моделі є наявність додаткового розширення, що дозволяє суттєво збільшити об&amp;#39;єм. Рекомендована вага завантаження становить до 28 кг.</description_ua>
+        <picture>https://sklad-valiz.com.ua/content/images/28/66043054967016_+abba0f33af.jpg</picture>
+        <picture>https://sklad-valiz.com.ua/content/images/28/23506708443799_+98a6903412.jpg</picture>
+        <picture>https://sklad-valiz.com.ua/content/images/28/92719029357614_+1619c4f6f4.jpg</picture>
+        <picture>https://sklad-valiz.com.ua/content/images/28/47863524980668_+977de288f8.jpg</picture>
+        <picture>https://sklad-valiz.com.ua/content/images/28/70219894396432_+7aac47f702.jpg</picture>
+        <picture>https://sklad-valiz.com.ua/content/images/28/50603749689649_+a2926b3638.jpg</picture>
+        <picture>https://sklad-valiz.com.ua/content/images/28/63312488232534_+ce0027641a.jpg</picture>
+        <param name="Колір">Шампань</param>
         <param name="Тип">Валізи</param>
         <param name="Матеріал корпусу">Поліпропілен</param>
         <param name="Стать">Унісекс</param>
