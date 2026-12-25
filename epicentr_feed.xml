@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-25 00:11">
+<yml_catalog date="2026-12-25 06:11">
   <offers>
     <offer id="33703-L-Champagne" available="true">
       <name lang="ru">Чемодан из полипропилена Snowball 33703 большой 101л шампань (33703-L-Champagne)</name>
@@ -767,7 +767,7 @@
       <param name="Вид застібки" paramcode="4790" valuecode="2944a4d50b2c51a63d1de3ea03a827b4">блискавка</param>
       <param name="Кількість відділень" paramcode="6930">2</param>
     </offer>
-    <offer id="MUR01-L-Champagne" available="true">
+    <offer id="MUR01-L-Champagne" available="false">
       <name lang="ru">Чемодан Wings MUR01 большой 95л шампань (MUR01-L-Champagne)</name>
       <name lang="ua">Валіза Wings MUR01 велика 95л шампань (MUR01-L-Champagne)</name>
       <price>3550</price>
@@ -26814,7 +26814,7 @@
       <param name="Вид застібки" paramcode="4790" valuecode="2944a4d50b2c51a63d1de3ea03a827b4">блискавка</param>
       <param name="Кількість відділень" paramcode="6930">2</param>
     </offer>
-    <offer id="WN01PC-M-Champagne" available="true">
+    <offer id="WN01PC-M-Champagne" available="false">
       <name lang="ru">Чемодан из поликарбоната Wings WN01 средний 63л шампань (WN01PC-M-Champagne)</name>
       <name lang="ua">Валіза з полікарбонату Wings WN01 середня 63л шампань (WN01PC-M-Champagne)</name>
       <price>2700</price>
