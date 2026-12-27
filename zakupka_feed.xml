@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-20 05:49">
+<yml_catalog date="2026-12-27 05:49">
 <shop>
 <name>SKLAD VALIZ</name>
 <company>SKLAD VALIZ</company>
@@ -658,30 +658,6 @@
 <param name="Замок">без замка</param>
 <param name="Размер">маленький</param>
 </offer>
-<offer id="876" available="false" portalid="5030">
-<url>https://sklad-valiz.com.ua/ru/riukzak-dlia-ruchnoi-poklazhi-himawari-17l-synii-himawari-xs-blue/</url>
-<price>1595</price>
-<currencyId>UAH</currencyId>
-<categoryId>5030</categoryId>
-<picture>https://sklad-valiz.com.ua/content/images/27/riukzak-dlia-ruchnoi-poklazhi-himawari-17l-synii-himawari-xs-blue-92293649144052_+73619321de.png</picture>
-<name>Рюкзак для лоукоста 17л синий (HIMAWARI-XS-Blue)</name>
-<name_ua>Рюкзак для лоукосту 17л синій (HIMAWARI-XS-Blue)</name_ua>
-<vendorCode>HIMAWARI-XS-Blue</vendorCode>
-<vendor>HIMAWARI</vendor>
-<country_of_origin>Япония</country_of_origin>
-<description><![CDATA[<p>Рюкзак для лоукосту HIMAWARI - це ідеальне поєднання стилю та функціональності для тих, хто постійно в русі. Завдяки вшитому дротовому каркасу основне відділення тримає форму, що дозволяє миттєво знайти потрібну річ. Ваші гаджети та дрібниці будуть впорядковані у продуманих кишенях, включаючи захисне місце для ноутбука до 14,1. Міцний водонепроникний нейлон надійно захистить вміст від раптового дощу, а вбудований USB-порт дозволить заряджати телефон прямо на ходу. Особлива конструкція з верхньою ручкою дає змогу використовувати рюкзак як сумку. Крім того, подорожі стануть комфортнішими завдяки спеціальному кріпленню на валізу. Вага завантаження 5-7кг.</p>]]></description>
-<description_ua><![CDATA[<p>Рюкзак для лоукосту HIMAWARI - це ідеальне поєднання стилю та функціональності для тих, хто постійно в русі. Завдяки вшитому дротовому каркасу основне відділення тримає форму, що дозволяє миттєво знайти потрібну річ. Ваші гаджети та дрібниці будуть впорядковані у продуманих кишенях, включаючи захисне місце для ноутбука до 14,1. Міцний водонепроникний нейлон надійно захистить вміст від раптового дощу, а вбудований USB-порт дозволить заряджати телефон прямо на ходу. Особлива конструкція з верхньою ручкою дає змогу використовувати рюкзак як сумку. Крім того, подорожі стануть комфортнішими завдяки спеціальному кріпленню на валізу. Вага завантаження 5-7кг.</p>]]></description_ua>
-<param name="Принт">без принта</param>
-<param name="Состояние">Новый</param>
-<param name="Количество отделений">2</param>
-<param name="Особенности цвета">другое</param>
-<param name="Цвет">синий</param>
-<param name="Тип">Рюкзак</param>
-<param name="Материал">нейлон</param>
-<param name="Половозрастная категория">унисекс</param>
-<param name="Замок">без замка</param>
-<param name="Размер">маленький</param>
-</offer>
 <offer id="879" available="false" portalid="5030">
 <url>https://sklad-valiz.com.ua/ru/riukzak-dlia-ruchnoi-poklazhi-travelite-12l-synii-tl096339-20-xs-blue/</url>
 <price>2525</price>
@@ -831,38 +807,6 @@
 <param name="Цвет">черный</param>
 <param name="Тип">чемодан</param>
 <param name="Материал">полипропилен</param>
-<param name="Половозрастная категория">унисекс</param>
-<param name="Замок">кодовый замок</param>
-<param name="Размер">маленький</param>
-<param name="Корпус">жесткий</param>
-</offer>
-<offer id="930" available="false" portalid="10855">
-<url>https://sklad-valiz.com.ua/ru/valiza-dlia-ruchnoi-poklazhi-wings-19168-mala-38-l-sira-19168-s-grey/</url>
-<price>1800</price>
-<currencyId>UAH</currencyId>
-<categoryId>10855</categoryId>
-<picture>https://sklad-valiz.com.ua/content/images/31/valiza-dlia-ruchnoi-poklazhi-wings-19168-mala-38-l-sira-19168-s-grey-52270636730356_+6173dc7e23.jpg</picture>
-<picture>https://sklad-valiz.com.ua/content/images/31/valiza-dlia-ruchnoi-poklazhi-wings-19168-mala-38-l-sira-19168-s-grey-48927284449444_+193f6b9fa4.jpg</picture>
-<picture>https://sklad-valiz.com.ua/content/images/31/valiza-dlia-ruchnoi-poklazhi-wings-19168-mala-38-l-sira-19168-s-grey-83212037488768_+f63a1b6ed8.jpg</picture>
-<picture>https://sklad-valiz.com.ua/content/images/31/valiza-dlia-ruchnoi-poklazhi-wings-19168-mala-38-l-sira-19168-s-grey-27727967707954_+b7c38beb3e.jpg</picture>
-<picture>https://sklad-valiz.com.ua/content/images/31/valiza-dlia-ruchnoi-poklazhi-wings-19168-mala-38-l-sira-19168-s-grey-26796989977401_+6868875c41.jpg</picture>
-<picture>https://sklad-valiz.com.ua/content/images/31/valiza-dlia-ruchnoi-poklazhi-wings-19168-mala-38-l-sira-19168-s-grey-28052408309911_+6d3f2ee046.jpg</picture>
-<picture>https://sklad-valiz.com.ua/content/images/31/valiza-dlia-ruchnoi-poklazhi-wings-19168-mala-38-l-sira-19168-s-grey-68768109030879_+935fce9ee0.jpg</picture>
-<name>Чемодан для ручной клади Wings 19168 малый 38 л серый (19168-S-Grey)</name>
-<name_ua>Валіза для ручної поклажі Wings 19168 мала 38 л сіра (19168-S-Grey)</name_ua>
-<vendorCode>19168-S-Grey</vendorCode>
-<vendor>Wings</vendor>
-<country_of_origin>Польша</country_of_origin>
-<description><![CDATA[<p>-</p>]]></description>
-<description_ua><![CDATA[<p>Валізи Wings 19168 з полікарбонату виготовлені з надміцного та ударостійкого матеріалу. Корпус надійно захищає крихкі речі від пошкоджень та стійкий до появи тріщин. Валізи оснащені подвійними поворотними колесами 360&deg;, вбудованим кодовим замком для захисту багажу та продуманою внутрішньою організацією з ременями-фіксаторами й додатковими кишенями.<br />  Розмір XS - ультракомпактний варіант для коротких відряджень та поїздок на 1-2 дні. Ідеально підходить для авіаперельотів як безкоштовна ручна поклажа у лоукостерів, а також для подорожей потягом чи авто. Вага завантаження 5-7кг.<br />  Розмір S - компактний варіант для коротких поїздок на 3-5 днів. Підходить для авіаперельотів як стандартна ручна поклажа, а також для подорожей потягом, автобусом чи автомобілем. Вага завантаження 12-15 кг.<br />  Розмір M - універсальний варіант для поїздок на 5-10 днів. Оптимальний для авіаперельотів як багаж, а також для подорожей потягом, автобусом чи автомобілем. Оснащений безшумними колесами для комфортного переміщення. Вага завантаження 18-20 кг.<br />  Розмір L - максимально місткий варіант для подорожей від 10 днів та сімейних поїздок. Призначений для перевезення в багажному відділенні літака, а також підходить для потягів, автобусів та автомобілів. Посилені колеса забезпечують легке керування важким багажем. Вага завантаження 22-25 кг.</p>]]></description_ua>
-<param name="Принт">без принта</param>
-<param name="Состояние">Новый</param>
-<param name="Количество отделений">2</param>
-<param name="Особенности цвета">другое</param>
-<param name="Особенности">выдвижная ручка|ручная кладь</param>
-<param name="Цвет">серый</param>
-<param name="Тип">чемодан</param>
-<param name="Материал">поликарбонат</param>
 <param name="Половозрастная категория">унисекс</param>
 <param name="Замок">кодовый замок</param>
 <param name="Размер">маленький</param>
@@ -1086,31 +1030,6 @@
 <param name="Половозрастная категория">унисекс</param>
 <param name="Замок">кодовый замок</param>
 <param name="Размер">гигант</param>
-<param name="Корпус">жесткий</param>
-</offer>
-<offer id="952" available="false" portalid="10855">
-<url>https://sklad-valiz.com.ua/ru/valiza-dlia-loukostu-easy-move-mini-20l-fuksiia-004-xs-fuchsia/</url>
-<price>1700</price>
-<currencyId>UAH</currencyId>
-<categoryId>10855</categoryId>
-<picture>https://sklad-valiz.com.ua/content/images/3/valiza-dlia-loukostu-easy-move-mini-20l-fuksiia-004-xs-fuchsia-41354318259744_+7ae956ac20.jpg</picture>
-<name>Чемодан для лоукоста Easy Move мини 20л фуксия (004-XS-Fuchsia)</name>
-<name_ua>Валіза для лоукосту Easy Move міні 20л фуксія (004-XS-Fuchsia)</name_ua>
-<vendorCode>004-XS-Fuchsia</vendorCode>
-<country_of_origin>Украина</country_of_origin>
-<description><![CDATA[-]]></description>
-<description_ua><![CDATA[-]]></description_ua>
-<param name="Принт">без принта</param>
-<param name="Состояние">Новый</param>
-<param name="Количество отделений">2</param>
-<param name="Особенности цвета">другое</param>
-<param name="Особенности">выдвижная ручка|ручная кладь</param>
-<param name="Цвет">розовый</param>
-<param name="Тип">чемодан</param>
-<param name="Материал">пластик</param>
-<param name="Половозрастная категория">унисекс</param>
-<param name="Замок">кодовый замок</param>
-<param name="Размер">маленький</param>
 <param name="Корпус">жесткий</param>
 </offer>
 <offer id="957" available="false" portalid="10855">
@@ -1588,38 +1507,6 @@
 <param name="Половозрастная категория">унисекс</param>
 <param name="Замок">кодовый замок</param>
 <param name="Размер">Комплект</param>
-<param name="Корпус">жесткий</param>
-</offer>
-<offer id="1017" available="false" portalid="10855">
-<url>https://sklad-valiz.com.ua/ru/valiza-z-rozshyrenniam-madisson-63703-mala-37l-korychneva-63703-s-brown/</url>
-<price>1573</price>
-<currencyId>UAH</currencyId>
-<categoryId>10855</categoryId>
-<picture>https://sklad-valiz.com.ua/content/images/18/67412822544454_+d7dc894718.jpg</picture>
-<picture>https://sklad-valiz.com.ua/content/images/18/43438876851363_+5acadbd8ff.jpg</picture>
-<picture>https://sklad-valiz.com.ua/content/images/18/23330302717318_+4da5da4371.jpg</picture>
-<picture>https://sklad-valiz.com.ua/content/images/18/98578108743221_+bb4bc0e1f2.jpg</picture>
-<picture>https://sklad-valiz.com.ua/content/images/18/59178439401212_+b107342549.jpg</picture>
-<picture>https://sklad-valiz.com.ua/content/images/18/27103007380572_+7ebede9d1b.jpg</picture>
-<picture>https://sklad-valiz.com.ua/content/images/18/77478529646118_+af682f17ef.jpg</picture>
-<name>Чемодан с расширением Madisson 63703 малый 37л коричневый (63703-S-Brown)</name>
-<name_ua>Валіза з розширенням Madisson 63703 мала 37л коричнева (63703-S-Brown)</name_ua>
-<vendorCode>63703-S-Brown</vendorCode>
-<vendor>Madisson</vendor>
-<country_of_origin>Франция</country_of_origin>
-<description><![CDATA[<p>Розмір L - максимально місткий варіант для тривалих подорожей від 10 днів або великих сімейних поїздок. Валіза призначена для здачі в багажне відділення і дозволяє взяти з собою все необхідне, не обмежуючи себе у речах. Матеріал поліпропілен забезпечує виняткову міцність та гнучкість: корпус витримує величезний тиск інших сумок у багажному відсіку та не тріскається навіть при неповному завантаженні. Модель оснащена посиленими поворотними колесами для легкого керування важким багажем, вбудованим кодовим замком для захисту вмісту та ергономічним внутрішнім простором із надійними фіксаторами. Вага завантаження становить 22&ndash;25кг.</p>]]></description>
-<description_ua><![CDATA[<p>Розмір L - максимально місткий варіант для тривалих подорожей від 10 днів або великих сімейних поїздок. Валіза призначена для здачі в багажне відділення і дозволяє взяти з собою все необхідне, не обмежуючи себе у речах. Матеріал поліпропілен забезпечує виняткову міцність та гнучкість: корпус витримує величезний тиск інших сумок у багажному відсіку та не тріскається навіть при неповному завантаженні. Модель оснащена посиленими поворотними колесами для легкого керування важким багажем, вбудованим кодовим замком для захисту вмісту та ергономічним внутрішнім простором із надійними фіксаторами. Вага завантаження становить 22&ndash;25кг.</p>]]></description_ua>
-<param name="Принт">без принта</param>
-<param name="Состояние">Новый</param>
-<param name="Количество отделений">2</param>
-<param name="Особенности цвета">другое</param>
-<param name="Особенности">выдвижная ручка|ручная кладь</param>
-<param name="Цвет">коричневый</param>
-<param name="Тип">чемодан</param>
-<param name="Материал">полипропилен</param>
-<param name="Половозрастная категория">унисекс</param>
-<param name="Замок">кодовый замок</param>
-<param name="Размер">маленький</param>
 <param name="Корпус">жесткий</param>
 </offer>
 <offer id="1021" available="false" portalid="10855">
@@ -2946,32 +2833,6 @@
 <param name="Размер">маленький</param>
 <param name="Корпус">жесткий</param>
 </offer>
-<offer id="1115" available="false" portalid="10855">
-<url>https://sklad-valiz.com.ua/ru/valiza-z-rozshyrenniam-carbon-65803-serednia-67l-shampan-65803-m-champagne/</url>
-<price>2400</price>
-<currencyId>UAH</currencyId>
-<categoryId>10855</categoryId>
-<picture>https://sklad-valiz.com.ua/content/images/16/valiza-z-rozshyrenniam-carbon-65803-serednia-67l-shampan-65803-m-champagne-79293312646857_+7d84aaa534.jpg</picture>
-<name>Чемодан с расширением Carbon 65803 средний 67л шампань (65803-M-Champagne)</name>
-<name_ua>Валіза з розширенням Carbon 65803 середня 67л шампань (65803-M-Champagne)</name_ua>
-<vendorCode>65803-M-Champagne</vendorCode>
-<vendor>Carbon</vendor>
-<country_of_origin>Украина</country_of_origin>
-<description><![CDATA[<p>Валіза з розширенням Carbon 65803 в розмірі M - це універсальний варіант середнього об&rsquo;єму, що ідеально підходить для поїздок на 5-10 днів. Валіза призначена для здачі в багажне відділення, забезпечуючи оптимальний баланс між місткістю та маневреністю. Матеріал поліпропілен гарантує максимальну міцність і гнучкість: корпус не тріскається від навантажень і зберігає форму, навіть якщо валіза заповнена не повністю. Модель оснащена надійними безшумними колесами, що обертаються на 360&deg;, вбудованим кодовим замком для безпеки та продуманим внутрішнім простором із перегородками та еластичними фіксаторами. Вага завантаження становить 18&ndash;20 кг.</p>]]></description>
-<description_ua><![CDATA[<p>Валіза з розширенням Carbon 65803 в розмірі M - це універсальний варіант середнього об&rsquo;єму, що ідеально підходить для поїздок на 5-10 днів. Валіза призначена для здачі в багажне відділення, забезпечуючи оптимальний баланс між місткістю та маневреністю. Матеріал поліпропілен гарантує максимальну міцність і гнучкість: корпус не тріскається від навантажень і зберігає форму, навіть якщо валіза заповнена не повністю. Модель оснащена надійними безшумними колесами, що обертаються на 360&deg;, вбудованим кодовим замком для безпеки та продуманим внутрішнім простором із перегородками та еластичними фіксаторами. Вага завантаження становить 18&ndash;20 кг.</p>]]></description_ua>
-<param name="Принт">без принта</param>
-<param name="Состояние">Новый</param>
-<param name="Количество отделений">2</param>
-<param name="Особенности цвета">другое</param>
-<param name="Особенности">выдвижная ручка</param>
-<param name="Цвет">бежевый</param>
-<param name="Тип">чемодан</param>
-<param name="Материал">полипропилен</param>
-<param name="Половозрастная категория">унисекс</param>
-<param name="Замок">кодовый замок</param>
-<param name="Размер">средний</param>
-<param name="Корпус">жесткий</param>
-</offer>
 <offer id="1117" available="false" portalid="10855">
 <url>https://sklad-valiz.com.ua/ru/nabir-valiz-z-rozshyrenniam-carbon-65803-3-v-1-chornyi-65803-set-black/</url>
 <price>4585</price>
@@ -3141,38 +3002,6 @@
 <param name="Половозрастная категория">унисекс</param>
 <param name="Замок">кодовый замок</param>
 <param name="Размер">маленький</param>
-<param name="Корпус">жесткий</param>
-</offer>
-<offer id="1127" available="false" portalid="10855">
-<url>https://sklad-valiz.com.ua/ru/valiza-z-rozshyrenniam-carbon-7898-serednia-67l-shampan-7898-m-champagne/</url>
-<price>2950</price>
-<currencyId>UAH</currencyId>
-<categoryId>10855</categoryId>
-<picture>https://sklad-valiz.com.ua/content/images/28/66043054967016_+abba0f33af.jpg</picture>
-<picture>https://sklad-valiz.com.ua/content/images/28/23506708443799_+98a6903412.jpg</picture>
-<picture>https://sklad-valiz.com.ua/content/images/28/92719029357614_+1619c4f6f4.jpg</picture>
-<picture>https://sklad-valiz.com.ua/content/images/28/47863524980668_+977de288f8.jpg</picture>
-<picture>https://sklad-valiz.com.ua/content/images/28/70219894396432_+7aac47f702.jpg</picture>
-<picture>https://sklad-valiz.com.ua/content/images/28/50603749689649_+a2926b3638.jpg</picture>
-<picture>https://sklad-valiz.com.ua/content/images/28/63312488232534_+ce0027641a.jpg</picture>
-<name>Чемодан с расширением Carbon 7898 средний 67л шампань (7898-M-Champagne)</name>
-<name_ua>Валіза з розширенням Carbon 7898 середня 67л шампань (7898-M-Champagne)</name_ua>
-<vendorCode>7898-M-Champagne</vendorCode>
-<vendor>Carbon</vendor>
-<country_of_origin>Украина</country_of_origin>
-<description><![CDATA[<p>Валіза з розширенням Carbon 7898 в розмірі L - це максимально місткий та надійний варіант великого об&rsquo;єму, який ідеально підходить для тривалих відпусток, тривалих сімейних подорожей або переїздів. Модель розрахована на здачу в багажне відділення авіалайнерів, пропонуючи мандрівникам бездоганний баланс між колосальним корисним простором та продуманою ергономікою.Виготовлений зі 100% поліпропілену, корпус має виняткову гнучкість та міцність: він стійкий до сильних механічних ударів і не тріскається під великими навантаженнями, навіть якщо внутрішній простір заповнений не повністю. Валіза обладнана чотирма подвійними поліуретановими колесами зі плавним обертанням на 360&deg;, що забезпечує абсолютно безшумний рух на будь-яких поверхнях. Додаткові верхня та бічна ручки, а також алюмінієва висувна ручка дозволяють комфортно переносити та котити важкий багаж. Безпеку ваших речей гарантують вологозахищена блискавка, стійка до злому, та інтегрований кодовий замок TSA з функцією митного огляду. Внутрішній простір ергономічно розділений на два глибокі відділи з тканинною перегородкою та еластичними компресійними ременями для надійної фіксації одягу. Головною перевагою моделі є наявність додаткового розширення, що дозволяє суттєво збільшити об&#39;єм. Рекомендована вага завантаження становить до 28 кг.</p>]]></description>
-<description_ua><![CDATA[<p>Валіза з розширенням Carbon 7898 в розмірі L - це максимально місткий та надійний варіант великого об&rsquo;єму, який ідеально підходить для тривалих відпусток, тривалих сімейних подорожей або переїздів. Модель розрахована на здачу в багажне відділення авіалайнерів, пропонуючи мандрівникам бездоганний баланс між колосальним корисним простором та продуманою ергономікою.Виготовлений зі 100% поліпропілену, корпус має виняткову гнучкість та міцність: він стійкий до сильних механічних ударів і не тріскається під великими навантаженнями, навіть якщо внутрішній простір заповнений не повністю. Валіза обладнана чотирма подвійними поліуретановими колесами зі плавним обертанням на 360&deg;, що забезпечує абсолютно безшумний рух на будь-яких поверхнях. Додаткові верхня та бічна ручки, а також алюмінієва висувна ручка дозволяють комфортно переносити та котити важкий багаж. Безпеку ваших речей гарантують вологозахищена блискавка, стійка до злому, та інтегрований кодовий замок TSA з функцією митного огляду. Внутрішній простір ергономічно розділений на два глибокі відділи з тканинною перегородкою та еластичними компресійними ременями для надійної фіксації одягу. Головною перевагою моделі є наявність додаткового розширення, що дозволяє суттєво збільшити об&#39;єм. Рекомендована вага завантаження становить до 28 кг.</p>]]></description_ua>
-<param name="Принт">без принта</param>
-<param name="Состояние">Новый</param>
-<param name="Количество отделений">2</param>
-<param name="Особенности цвета">другое</param>
-<param name="Особенности">выдвижная ручка</param>
-<param name="Цвет">бежевый</param>
-<param name="Тип">чемодан</param>
-<param name="Материал">полипропилен</param>
-<param name="Половозрастная категория">унисекс</param>
-<param name="Замок">кодовый замок</param>
-<param name="Размер">средний</param>
 <param name="Корпус">жесткий</param>
 </offer>
 <offer id="1128" available="false" portalid="10855">
@@ -5712,38 +5541,6 @@
 <param name="Размер">маленький</param>
 <param name="Корпус">жесткий</param>
 </offer>
-<offer id="1272" available="false" portalid="10855">
-<url>https://sklad-valiz.com.ua/ru/valiza-z-polikarbonatu-wings-wn01-serednia-63l-shampan-wn01pc-m-champagne/</url>
-<price>2700</price>
-<currencyId>UAH</currencyId>
-<categoryId>10855</categoryId>
-<picture>https://sklad-valiz.com.ua/content/images/23/valiza-z-polikarbonatu-wings-wn01-serednia-63l-shampan-wn01pc-m-champagne-35475053143647_+8234691047.jpg</picture>
-<picture>https://sklad-valiz.com.ua/content/images/23/valiza-z-polikarbonatu-wings-wn01-serednia-63l-shampan-wn01pc-m-champagne-44919496105444_+1a04b26fe6.jpg</picture>
-<picture>https://sklad-valiz.com.ua/content/images/23/valiza-z-polikarbonatu-wings-wn01-serednia-63l-shampan-wn01pc-m-champagne-44327043076495_+94c51cf8c3.jpg</picture>
-<picture>https://sklad-valiz.com.ua/content/images/23/valiza-z-polikarbonatu-wings-wn01-serednia-63l-shampan-wn01pc-m-champagne-44678936512585_+038ec889ee.jpg</picture>
-<picture>https://sklad-valiz.com.ua/content/images/23/valiza-z-polikarbonatu-wings-wn01-serednia-63l-shampan-wn01pc-m-champagne-67990094734091_+8249911684.jpg</picture>
-<picture>https://sklad-valiz.com.ua/content/images/23/valiza-z-polikarbonatu-wings-wn01-serednia-63l-shampan-wn01pc-m-champagne-44854374984763_+377414409c.jpg</picture>
-<picture>https://sklad-valiz.com.ua/content/images/23/valiza-z-polikarbonatu-wings-wn01-serednia-63l-shampan-wn01pc-m-champagne-41721872254047_+5ade66e219.jpg</picture>
-<name>Чемодан из поликарбоната Wings WN01 средний 63л шампань (WN01PC-M-Champagne)</name>
-<name_ua>Валіза з полікарбонату Wings WN01 середня 63л шампань (WN01PC-M-Champagne)</name_ua>
-<vendorCode>WN01PC-M-Champagne</vendorCode>
-<vendor>Wings</vendor>
-<country_of_origin>Польша</country_of_origin>
-<description><![CDATA[<p>Валіза з полікарбонату Wings WN01 в розмірі М - це універсальний вибір для подорожей середньої тривалості від 5 до 10 днів або одиночних поїздок, де важливо зберегти баланс між місткістю та компактністю. Валіза призначена для здачі в багажне відділення і є ідельним компромісом для тих, хто не хоче везти надто великий багаж, але потребує достатньо місця для речей. Виготовлення корпусу з полікарбонату забезпечує виробу неперевершену гнучкість, міцність та тривалий термін служби. Цей високоеластичний преміум-матеріал здатний витримувати сильні удари й екстремальний тиск під час завантаження в аеропорту. Завдяки таким властивостям матеріалу валіза є максимально стійкою до розтріскування, надійно захищаючи ваш багаж під час багатьох перельотів. Модель оснащена посиленими поворотними колесами, що забезпечують легкий хід і маневреність у чергах чи на терміналах. Для захисту багажу встановлено вбудований кодовий замок, а внутрішній простір організований з використанням надійних фіксаторів та перегородок. Вага завантаження становить 18-20 кг.</p>]]></description>
-<description_ua><![CDATA[<p>Валіза з полікарбонату Wings WN01 в розмірі М - це універсальний вибір для подорожей середньої тривалості від 5 до 10 днів або одиночних поїздок, де важливо зберегти баланс між місткістю та компактністю. Валіза призначена для здачі в багажне відділення і є ідельним компромісом для тих, хто не хоче везти надто великий багаж, але потребує достатньо місця для речей. Виготовлення корпусу з полікарбонату забезпечує виробу неперевершену гнучкість, міцність та тривалий термін служби. Цей високоеластичний преміум-матеріал здатний витримувати сильні удари й екстремальний тиск під час завантаження в аеропорту. Завдяки таким властивостям матеріалу валіза є максимально стійкою до розтріскування, надійно захищаючи ваш багаж під час багатьох перельотів. Модель оснащена посиленими поворотними колесами, що забезпечують легкий хід і маневреність у чергах чи на терміналах. Для захисту багажу встановлено вбудований кодовий замок, а внутрішній простір організований з використанням надійних фіксаторів та перегородок. Вага завантаження становить 18-20 кг.</p>]]></description_ua>
-<param name="Принт">без принта</param>
-<param name="Состояние">Новый</param>
-<param name="Количество отделений">2</param>
-<param name="Особенности цвета">другое</param>
-<param name="Особенности">выдвижная ручка</param>
-<param name="Цвет">бежевый</param>
-<param name="Тип">чемодан</param>
-<param name="Материал">поликарбонат</param>
-<param name="Половозрастная категория">унисекс</param>
-<param name="Замок">кодовый замок</param>
-<param name="Размер">средний</param>
-<param name="Корпус">жесткий</param>
-</offer>
 <offer id="1275" available="false" portalid="10855">
 <url>https://sklad-valiz.com.ua/ru/valiza-z-polikarbonatu-wings-wn01-serednia-63l-chorna-wn01pc-m-black/</url>
 <price>2700</price>
@@ -5801,38 +5598,6 @@
 <param name="Особенности цвета">другое</param>
 <param name="Особенности">выдвижная ручка</param>
 <param name="Цвет">бежевый</param>
-<param name="Тип">чемодан</param>
-<param name="Материал">поликарбонат</param>
-<param name="Половозрастная категория">унисекс</param>
-<param name="Замок">кодовый замок</param>
-<param name="Размер">большой</param>
-<param name="Корпус">жесткий</param>
-</offer>
-<offer id="1279" available="false" portalid="10855">
-<url>https://sklad-valiz.com.ua/ru/valiza-z-polikarbonatu-wings-wn01-velyka-97l-chorna-wn01pc-l-black/</url>
-<price>2750</price>
-<currencyId>UAH</currencyId>
-<categoryId>10855</categoryId>
-<picture>https://sklad-valiz.com.ua/content/images/30/valiza-z-polikarbonatu-wings-wn01-velyka-97l-chorna-wn01pc-l-black-89463157520674_+83af55156b.jpg</picture>
-<picture>https://sklad-valiz.com.ua/content/images/30/valiza-z-polikarbonatu-wings-wn01-velyka-97l-chorna-wn01pc-l-black-45406886406092_+6101241c92.jpg</picture>
-<picture>https://sklad-valiz.com.ua/content/images/30/valiza-z-polikarbonatu-wings-wn01-velyka-97l-chorna-wn01pc-l-black-41083854098031_+46fbe71b94.jpg</picture>
-<picture>https://sklad-valiz.com.ua/content/images/30/valiza-z-polikarbonatu-wings-wn01-velyka-97l-chorna-wn01pc-l-black-68349920905124_+ecfc2257ca.jpg</picture>
-<picture>https://sklad-valiz.com.ua/content/images/30/valiza-z-polikarbonatu-wings-wn01-velyka-97l-chorna-wn01pc-l-black-13844882466208_+21100749c8.jpg</picture>
-<picture>https://sklad-valiz.com.ua/content/images/30/valiza-z-polikarbonatu-wings-wn01-velyka-97l-chorna-wn01pc-l-black-12334062141007_+e54df404d1.jpg</picture>
-<picture>https://sklad-valiz.com.ua/content/images/30/valiza-z-polikarbonatu-wings-wn01-velyka-97l-chorna-wn01pc-l-black-89738162602242_+0f545fedd4.jpg</picture>
-<name>Чемодан из поликарбоната Wings WN01 большой 97л черный (WN01PC-L-Black)</name>
-<name_ua>Валіза з полікарбонату Wings WN01 велика 97л чорна (WN01PC-L-Black)</name_ua>
-<vendorCode>WN01PC-L-Black</vendorCode>
-<vendor>Wings</vendor>
-<country_of_origin>Польша</country_of_origin>
-<description><![CDATA[<p>Валіза з полікарбонату Wings WN01 в розмірі L - ідеальний варіант для тривалих відпусток від 10 днів або сімейних подорожей. Ця модель створена для здачі в багаж, пропонуючи максимальний об&rsquo;єм, щоб ви могли взяти всі необхідні речі без жодних компромісів. Завдяки використанню 100% полікарбонату валіза поєднує в собі виняткову міцність та гнучкість корпусних деталей. Така еластичність гарантує максимальну довговічність та надійний захист ваших речей у найекстремальніших умовах. Валіза оснащена посиленою системою поворотних коліс, що дозволяє плавно маневрувати навіть при повному завантаженні. Для безпеки передбачено вбудований кодовий замок, а продуманий внутрішній простір із фіксаторами допоможе акуратно організувати багаж. Вага завантаження становить 22-25 кг.</p>]]></description>
-<description_ua><![CDATA[<p>Валіза з полікарбонату Wings WN01 в розмірі L - ідеальний варіант для тривалих відпусток від 10 днів або сімейних подорожей. Ця модель створена для здачі в багаж, пропонуючи максимальний об&rsquo;єм, щоб ви могли взяти всі необхідні речі без жодних компромісів. Завдяки використанню 100% полікарбонату валіза поєднує в собі виняткову міцність та гнучкість корпусних деталей. Така еластичність гарантує максимальну довговічність та надійний захист ваших речей у найекстремальніших умовах. Валіза оснащена посиленою системою поворотних коліс, що дозволяє плавно маневрувати навіть при повному завантаженні. Для безпеки передбачено вбудований кодовий замок, а продуманий внутрішній простір із фіксаторами допоможе акуратно організувати багаж. Вага завантаження становить 22-25 кг.</p>]]></description_ua>
-<param name="Принт">без принта</param>
-<param name="Состояние">Новый</param>
-<param name="Количество отделений">2</param>
-<param name="Особенности цвета">другое</param>
-<param name="Особенности">выдвижная ручка</param>
-<param name="Цвет">черный</param>
 <param name="Тип">чемодан</param>
 <param name="Материал">поликарбонат</param>
 <param name="Половозрастная категория">унисекс</param>
@@ -8112,6 +7877,30 @@
 <param name="Размер">Комплект</param>
 <param name="Корпус">жесткий</param>
 </offer>
+<offer id="876" available="false" portalid="5030">
+<url>https://sklad-valiz.com.ua/ru/riukzak-dlia-ruchnoi-poklazhi-himawari-17l-synii-himawari-xs-blue/</url>
+<price>1595</price>
+<currencyId>UAH</currencyId>
+<categoryId>5030</categoryId>
+<picture>https://sklad-valiz.com.ua/content/images/27/riukzak-dlia-ruchnoi-poklazhi-himawari-17l-synii-himawari-xs-blue-92293649144052_+73619321de.png</picture>
+<name>Рюкзак для лоукоста 17л синий (HIMAWARI-XS-Blue)</name>
+<name_ua>Рюкзак для лоукосту 17л синій (HIMAWARI-XS-Blue)</name_ua>
+<vendorCode>HIMAWARI-XS-Blue</vendorCode>
+<vendor>HIMAWARI</vendor>
+<country_of_origin>Япония</country_of_origin>
+<description><![CDATA[<p>Рюкзак для лоукосту HIMAWARI - це ідеальне поєднання стилю та функціональності для тих, хто постійно в русі. Завдяки вшитому дротовому каркасу основне відділення тримає форму, що дозволяє миттєво знайти потрібну річ. Ваші гаджети та дрібниці будуть впорядковані у продуманих кишенях, включаючи захисне місце для ноутбука до 14,1. Міцний водонепроникний нейлон надійно захистить вміст від раптового дощу, а вбудований USB-порт дозволить заряджати телефон прямо на ходу. Особлива конструкція з верхньою ручкою дає змогу використовувати рюкзак як сумку. Крім того, подорожі стануть комфортнішими завдяки спеціальному кріпленню на валізу. Вага завантаження 5-7кг.</p>]]></description>
+<description_ua><![CDATA[<p>Рюкзак для лоукосту HIMAWARI - це ідеальне поєднання стилю та функціональності для тих, хто постійно в русі. Завдяки вшитому дротовому каркасу основне відділення тримає форму, що дозволяє миттєво знайти потрібну річ. Ваші гаджети та дрібниці будуть впорядковані у продуманих кишенях, включаючи захисне місце для ноутбука до 14,1. Міцний водонепроникний нейлон надійно захистить вміст від раптового дощу, а вбудований USB-порт дозволить заряджати телефон прямо на ходу. Особлива конструкція з верхньою ручкою дає змогу використовувати рюкзак як сумку. Крім того, подорожі стануть комфортнішими завдяки спеціальному кріпленню на валізу. Вага завантаження 5-7кг.</p>]]></description_ua>
+<param name="Принт">без принта</param>
+<param name="Состояние">Новый</param>
+<param name="Количество отделений">2</param>
+<param name="Особенности цвета">другое</param>
+<param name="Цвет">синий</param>
+<param name="Тип">Рюкзак</param>
+<param name="Материал">нейлон</param>
+<param name="Половозрастная категория">унисекс</param>
+<param name="Замок">без замка</param>
+<param name="Размер">маленький</param>
+</offer>
 <offer id="877" available="false" portalid="5030">
 <url>https://sklad-valiz.com.ua/ru/riukzak-dlia-ruchnoi-poklazhi-snowball-24l-chornyi-22103-xs-black/</url>
 <price>2943</price>
@@ -9240,6 +9029,38 @@
 <param name="Размер">средний</param>
 <param name="Корпус">жесткий</param>
 </offer>
+<offer id="930" available="false" portalid="10855">
+<url>https://sklad-valiz.com.ua/ru/valiza-dlia-ruchnoi-poklazhi-wings-19168-mala-38-l-sira-19168-s-grey/</url>
+<price>1800</price>
+<currencyId>UAH</currencyId>
+<categoryId>10855</categoryId>
+<picture>https://sklad-valiz.com.ua/content/images/31/valiza-dlia-ruchnoi-poklazhi-wings-19168-mala-38-l-sira-19168-s-grey-52270636730356_+6173dc7e23.jpg</picture>
+<picture>https://sklad-valiz.com.ua/content/images/31/valiza-dlia-ruchnoi-poklazhi-wings-19168-mala-38-l-sira-19168-s-grey-48927284449444_+193f6b9fa4.jpg</picture>
+<picture>https://sklad-valiz.com.ua/content/images/31/valiza-dlia-ruchnoi-poklazhi-wings-19168-mala-38-l-sira-19168-s-grey-83212037488768_+f63a1b6ed8.jpg</picture>
+<picture>https://sklad-valiz.com.ua/content/images/31/valiza-dlia-ruchnoi-poklazhi-wings-19168-mala-38-l-sira-19168-s-grey-27727967707954_+b7c38beb3e.jpg</picture>
+<picture>https://sklad-valiz.com.ua/content/images/31/valiza-dlia-ruchnoi-poklazhi-wings-19168-mala-38-l-sira-19168-s-grey-26796989977401_+6868875c41.jpg</picture>
+<picture>https://sklad-valiz.com.ua/content/images/31/valiza-dlia-ruchnoi-poklazhi-wings-19168-mala-38-l-sira-19168-s-grey-28052408309911_+6d3f2ee046.jpg</picture>
+<picture>https://sklad-valiz.com.ua/content/images/31/valiza-dlia-ruchnoi-poklazhi-wings-19168-mala-38-l-sira-19168-s-grey-68768109030879_+935fce9ee0.jpg</picture>
+<name>Чемодан для ручной клади Wings 19168 малый 38 л серый (19168-S-Grey)</name>
+<name_ua>Валіза для ручної поклажі Wings 19168 мала 38 л сіра (19168-S-Grey)</name_ua>
+<vendorCode>19168-S-Grey</vendorCode>
+<vendor>Wings</vendor>
+<country_of_origin>Польша</country_of_origin>
+<description><![CDATA[<p>-</p>]]></description>
+<description_ua><![CDATA[<p>Валізи Wings 19168 з полікарбонату виготовлені з надміцного та ударостійкого матеріалу. Корпус надійно захищає крихкі речі від пошкоджень та стійкий до появи тріщин. Валізи оснащені подвійними поворотними колесами 360&deg;, вбудованим кодовим замком для захисту багажу та продуманою внутрішньою організацією з ременями-фіксаторами й додатковими кишенями.<br />  Розмір XS - ультракомпактний варіант для коротких відряджень та поїздок на 1-2 дні. Ідеально підходить для авіаперельотів як безкоштовна ручна поклажа у лоукостерів, а також для подорожей потягом чи авто. Вага завантаження 5-7кг.<br />  Розмір S - компактний варіант для коротких поїздок на 3-5 днів. Підходить для авіаперельотів як стандартна ручна поклажа, а також для подорожей потягом, автобусом чи автомобілем. Вага завантаження 12-15 кг.<br />  Розмір M - універсальний варіант для поїздок на 5-10 днів. Оптимальний для авіаперельотів як багаж, а також для подорожей потягом, автобусом чи автомобілем. Оснащений безшумними колесами для комфортного переміщення. Вага завантаження 18-20 кг.<br />  Розмір L - максимально місткий варіант для подорожей від 10 днів та сімейних поїздок. Призначений для перевезення в багажному відділенні літака, а також підходить для потягів, автобусів та автомобілів. Посилені колеса забезпечують легке керування важким багажем. Вага завантаження 22-25 кг.</p>]]></description_ua>
+<param name="Принт">без принта</param>
+<param name="Состояние">Новый</param>
+<param name="Количество отделений">2</param>
+<param name="Особенности цвета">другое</param>
+<param name="Особенности">выдвижная ручка|ручная кладь</param>
+<param name="Цвет">серый</param>
+<param name="Тип">чемодан</param>
+<param name="Материал">поликарбонат</param>
+<param name="Половозрастная категория">унисекс</param>
+<param name="Замок">кодовый замок</param>
+<param name="Размер">маленький</param>
+<param name="Корпус">жесткий</param>
+</offer>
 <offer id="932" available="false" portalid="10855">
 <url>https://sklad-valiz.com.ua/ru/valiza-dlia-ruchnoi-poklazhi-wings-19168-mala-38-l-zelena-19168-s-dark-green/</url>
 <price>2000</price>
@@ -9599,6 +9420,31 @@
 <param name="Половозрастная категория">унисекс</param>
 <param name="Замок">кодовый замок</param>
 <param name="Размер">средний</param>
+<param name="Корпус">жесткий</param>
+</offer>
+<offer id="952" available="false" portalid="10855">
+<url>https://sklad-valiz.com.ua/ru/valiza-dlia-loukostu-easy-move-mini-20l-fuksiia-004-xs-fuchsia/</url>
+<price>1700</price>
+<currencyId>UAH</currencyId>
+<categoryId>10855</categoryId>
+<picture>https://sklad-valiz.com.ua/content/images/3/valiza-dlia-loukostu-easy-move-mini-20l-fuksiia-004-xs-fuchsia-41354318259744_+7ae956ac20.jpg</picture>
+<name>Чемодан для лоукоста Easy Move мини 20л фуксия (004-XS-Fuchsia)</name>
+<name_ua>Валіза для лоукосту Easy Move міні 20л фуксія (004-XS-Fuchsia)</name_ua>
+<vendorCode>004-XS-Fuchsia</vendorCode>
+<country_of_origin>Украина</country_of_origin>
+<description><![CDATA[-]]></description>
+<description_ua><![CDATA[-]]></description_ua>
+<param name="Принт">без принта</param>
+<param name="Состояние">Новый</param>
+<param name="Количество отделений">2</param>
+<param name="Особенности цвета">другое</param>
+<param name="Особенности">выдвижная ручка|ручная кладь</param>
+<param name="Цвет">розовый</param>
+<param name="Тип">чемодан</param>
+<param name="Материал">пластик</param>
+<param name="Половозрастная категория">унисекс</param>
+<param name="Замок">кодовый замок</param>
+<param name="Размер">маленький</param>
 <param name="Корпус">жесткий</param>
 </offer>
 <offer id="953" available="false" portalid="10855">
@@ -10524,6 +10370,38 @@
 <param name="Особенности цвета">другое</param>
 <param name="Особенности">выдвижная ручка|ручная кладь</param>
 <param name="Цвет">серый</param>
+<param name="Тип">чемодан</param>
+<param name="Материал">полипропилен</param>
+<param name="Половозрастная категория">унисекс</param>
+<param name="Замок">кодовый замок</param>
+<param name="Размер">маленький</param>
+<param name="Корпус">жесткий</param>
+</offer>
+<offer id="1017" available="false" portalid="10855">
+<url>https://sklad-valiz.com.ua/ru/valiza-z-rozshyrenniam-madisson-63703-mala-37l-korychneva-63703-s-brown/</url>
+<price>1573</price>
+<currencyId>UAH</currencyId>
+<categoryId>10855</categoryId>
+<picture>https://sklad-valiz.com.ua/content/images/18/67412822544454_+d7dc894718.jpg</picture>
+<picture>https://sklad-valiz.com.ua/content/images/18/43438876851363_+5acadbd8ff.jpg</picture>
+<picture>https://sklad-valiz.com.ua/content/images/18/23330302717318_+4da5da4371.jpg</picture>
+<picture>https://sklad-valiz.com.ua/content/images/18/98578108743221_+bb4bc0e1f2.jpg</picture>
+<picture>https://sklad-valiz.com.ua/content/images/18/59178439401212_+b107342549.jpg</picture>
+<picture>https://sklad-valiz.com.ua/content/images/18/27103007380572_+7ebede9d1b.jpg</picture>
+<picture>https://sklad-valiz.com.ua/content/images/18/77478529646118_+af682f17ef.jpg</picture>
+<name>Чемодан с расширением Madisson 63703 малый 37л коричневый (63703-S-Brown)</name>
+<name_ua>Валіза з розширенням Madisson 63703 мала 37л коричнева (63703-S-Brown)</name_ua>
+<vendorCode>63703-S-Brown</vendorCode>
+<vendor>Madisson</vendor>
+<country_of_origin>Франция</country_of_origin>
+<description><![CDATA[<p>Розмір L - максимально місткий варіант для тривалих подорожей від 10 днів або великих сімейних поїздок. Валіза призначена для здачі в багажне відділення і дозволяє взяти з собою все необхідне, не обмежуючи себе у речах. Матеріал поліпропілен забезпечує виняткову міцність та гнучкість: корпус витримує величезний тиск інших сумок у багажному відсіку та не тріскається навіть при неповному завантаженні. Модель оснащена посиленими поворотними колесами для легкого керування важким багажем, вбудованим кодовим замком для захисту вмісту та ергономічним внутрішнім простором із надійними фіксаторами. Вага завантаження становить 22&ndash;25кг.</p>]]></description>
+<description_ua><![CDATA[<p>Розмір L - максимально місткий варіант для тривалих подорожей від 10 днів або великих сімейних поїздок. Валіза призначена для здачі в багажне відділення і дозволяє взяти з собою все необхідне, не обмежуючи себе у речах. Матеріал поліпропілен забезпечує виняткову міцність та гнучкість: корпус витримує величезний тиск інших сумок у багажному відсіку та не тріскається навіть при неповному завантаженні. Модель оснащена посиленими поворотними колесами для легкого керування важким багажем, вбудованим кодовим замком для захисту вмісту та ергономічним внутрішнім простором із надійними фіксаторами. Вага завантаження становить 22&ndash;25кг.</p>]]></description_ua>
+<param name="Принт">без принта</param>
+<param name="Состояние">Новый</param>
+<param name="Количество отделений">2</param>
+<param name="Особенности цвета">другое</param>
+<param name="Особенности">выдвижная ручка|ручная кладь</param>
+<param name="Цвет">коричневый</param>
 <param name="Тип">чемодан</param>
 <param name="Материал">полипропилен</param>
 <param name="Половозрастная категория">унисекс</param>
@@ -12044,6 +11922,32 @@
 <param name="Размер">маленький</param>
 <param name="Корпус">мягкий</param>
 </offer>
+<offer id="1115" available="false" portalid="10855">
+<url>https://sklad-valiz.com.ua/ru/valiza-z-rozshyrenniam-carbon-65803-serednia-67l-shampan-65803-m-champagne/</url>
+<price>2400</price>
+<currencyId>UAH</currencyId>
+<categoryId>10855</categoryId>
+<picture>https://sklad-valiz.com.ua/content/images/16/valiza-z-rozshyrenniam-carbon-65803-serednia-67l-shampan-65803-m-champagne-79293312646857_+7d84aaa534.jpg</picture>
+<name>Чемодан с расширением Carbon 65803 средний 67л шампань (65803-M-Champagne)</name>
+<name_ua>Валіза з розширенням Carbon 65803 середня 67л шампань (65803-M-Champagne)</name_ua>
+<vendorCode>65803-M-Champagne</vendorCode>
+<vendor>Carbon</vendor>
+<country_of_origin>Украина</country_of_origin>
+<description><![CDATA[<p>Валіза з розширенням Carbon 65803 в розмірі M - це універсальний варіант середнього об&rsquo;єму, що ідеально підходить для поїздок на 5-10 днів. Валіза призначена для здачі в багажне відділення, забезпечуючи оптимальний баланс між місткістю та маневреністю. Матеріал поліпропілен гарантує максимальну міцність і гнучкість: корпус не тріскається від навантажень і зберігає форму, навіть якщо валіза заповнена не повністю. Модель оснащена надійними безшумними колесами, що обертаються на 360&deg;, вбудованим кодовим замком для безпеки та продуманим внутрішнім простором із перегородками та еластичними фіксаторами. Вага завантаження становить 18&ndash;20 кг.</p>]]></description>
+<description_ua><![CDATA[<p>Валіза з розширенням Carbon 65803 в розмірі M - це універсальний варіант середнього об&rsquo;єму, що ідеально підходить для поїздок на 5-10 днів. Валіза призначена для здачі в багажне відділення, забезпечуючи оптимальний баланс між місткістю та маневреністю. Матеріал поліпропілен гарантує максимальну міцність і гнучкість: корпус не тріскається від навантажень і зберігає форму, навіть якщо валіза заповнена не повністю. Модель оснащена надійними безшумними колесами, що обертаються на 360&deg;, вбудованим кодовим замком для безпеки та продуманим внутрішнім простором із перегородками та еластичними фіксаторами. Вага завантаження становить 18&ndash;20 кг.</p>]]></description_ua>
+<param name="Принт">без принта</param>
+<param name="Состояние">Новый</param>
+<param name="Количество отделений">2</param>
+<param name="Особенности цвета">другое</param>
+<param name="Особенности">выдвижная ручка</param>
+<param name="Цвет">бежевый</param>
+<param name="Тип">чемодан</param>
+<param name="Материал">полипропилен</param>
+<param name="Половозрастная категория">унисекс</param>
+<param name="Замок">кодовый замок</param>
+<param name="Размер">средний</param>
+<param name="Корпус">жесткий</param>
+</offer>
 <offer id="1116" available="false" portalid="10855">
 <url>https://sklad-valiz.com.ua/ru/valiza-z-rozshyrenniam-carbon-65803-serednia-67l-chorna-65803-m-black/</url>
 <price>2400</price>
@@ -12176,6 +12080,38 @@
 <param name="Особенности цвета">другое</param>
 <param name="Особенности">выдвижная ручка</param>
 <param name="Цвет">серый</param>
+<param name="Тип">чемодан</param>
+<param name="Материал">полипропилен</param>
+<param name="Половозрастная категория">унисекс</param>
+<param name="Замок">кодовый замок</param>
+<param name="Размер">средний</param>
+<param name="Корпус">жесткий</param>
+</offer>
+<offer id="1127" available="false" portalid="10855">
+<url>https://sklad-valiz.com.ua/ru/valiza-z-rozshyrenniam-carbon-7898-serednia-67l-shampan-7898-m-champagne/</url>
+<price>2950</price>
+<currencyId>UAH</currencyId>
+<categoryId>10855</categoryId>
+<picture>https://sklad-valiz.com.ua/content/images/28/66043054967016_+abba0f33af.jpg</picture>
+<picture>https://sklad-valiz.com.ua/content/images/28/23506708443799_+98a6903412.jpg</picture>
+<picture>https://sklad-valiz.com.ua/content/images/28/92719029357614_+1619c4f6f4.jpg</picture>
+<picture>https://sklad-valiz.com.ua/content/images/28/47863524980668_+977de288f8.jpg</picture>
+<picture>https://sklad-valiz.com.ua/content/images/28/70219894396432_+7aac47f702.jpg</picture>
+<picture>https://sklad-valiz.com.ua/content/images/28/50603749689649_+a2926b3638.jpg</picture>
+<picture>https://sklad-valiz.com.ua/content/images/28/63312488232534_+ce0027641a.jpg</picture>
+<name>Чемодан с расширением Carbon 7898 средний 67л шампань (7898-M-Champagne)</name>
+<name_ua>Валіза з розширенням Carbon 7898 середня 67л шампань (7898-M-Champagne)</name_ua>
+<vendorCode>7898-M-Champagne</vendorCode>
+<vendor>Carbon</vendor>
+<country_of_origin>Украина</country_of_origin>
+<description><![CDATA[<p>Валіза з розширенням Carbon 7898 в розмірі L - це максимально місткий та надійний варіант великого об&rsquo;єму, який ідеально підходить для тривалих відпусток, тривалих сімейних подорожей або переїздів. Модель розрахована на здачу в багажне відділення авіалайнерів, пропонуючи мандрівникам бездоганний баланс між колосальним корисним простором та продуманою ергономікою.Виготовлений зі 100% поліпропілену, корпус має виняткову гнучкість та міцність: він стійкий до сильних механічних ударів і не тріскається під великими навантаженнями, навіть якщо внутрішній простір заповнений не повністю. Валіза обладнана чотирма подвійними поліуретановими колесами зі плавним обертанням на 360&deg;, що забезпечує абсолютно безшумний рух на будь-яких поверхнях. Додаткові верхня та бічна ручки, а також алюмінієва висувна ручка дозволяють комфортно переносити та котити важкий багаж. Безпеку ваших речей гарантують вологозахищена блискавка, стійка до злому, та інтегрований кодовий замок TSA з функцією митного огляду. Внутрішній простір ергономічно розділений на два глибокі відділи з тканинною перегородкою та еластичними компресійними ременями для надійної фіксації одягу. Головною перевагою моделі є наявність додаткового розширення, що дозволяє суттєво збільшити об&#39;єм. Рекомендована вага завантаження становить до 28 кг.</p>]]></description>
+<description_ua><![CDATA[<p>Валіза з розширенням Carbon 7898 в розмірі L - це максимально місткий та надійний варіант великого об&rsquo;єму, який ідеально підходить для тривалих відпусток, тривалих сімейних подорожей або переїздів. Модель розрахована на здачу в багажне відділення авіалайнерів, пропонуючи мандрівникам бездоганний баланс між колосальним корисним простором та продуманою ергономікою.Виготовлений зі 100% поліпропілену, корпус має виняткову гнучкість та міцність: він стійкий до сильних механічних ударів і не тріскається під великими навантаженнями, навіть якщо внутрішній простір заповнений не повністю. Валіза обладнана чотирма подвійними поліуретановими колесами зі плавним обертанням на 360&deg;, що забезпечує абсолютно безшумний рух на будь-яких поверхнях. Додаткові верхня та бічна ручки, а також алюмінієва висувна ручка дозволяють комфортно переносити та котити важкий багаж. Безпеку ваших речей гарантують вологозахищена блискавка, стійка до злому, та інтегрований кодовий замок TSA з функцією митного огляду. Внутрішній простір ергономічно розділений на два глибокі відділи з тканинною перегородкою та еластичними компресійними ременями для надійної фіксації одягу. Головною перевагою моделі є наявність додаткового розширення, що дозволяє суттєво збільшити об&#39;єм. Рекомендована вага завантаження становить до 28 кг.</p>]]></description_ua>
+<param name="Принт">без принта</param>
+<param name="Состояние">Новый</param>
+<param name="Количество отделений">2</param>
+<param name="Особенности цвета">другое</param>
+<param name="Особенности">выдвижная ручка</param>
+<param name="Цвет">бежевый</param>
 <param name="Тип">чемодан</param>
 <param name="Материал">полипропилен</param>
 <param name="Половозрастная категория">унисекс</param>
@@ -13747,6 +13683,38 @@
 <param name="Размер">маленький</param>
 <param name="Корпус">жесткий</param>
 </offer>
+<offer id="1272" available="false" portalid="10855">
+<url>https://sklad-valiz.com.ua/ru/valiza-z-polikarbonatu-wings-wn01-serednia-63l-shampan-wn01pc-m-champagne/</url>
+<price>2700</price>
+<currencyId>UAH</currencyId>
+<categoryId>10855</categoryId>
+<picture>https://sklad-valiz.com.ua/content/images/23/valiza-z-polikarbonatu-wings-wn01-serednia-63l-shampan-wn01pc-m-champagne-35475053143647_+8234691047.jpg</picture>
+<picture>https://sklad-valiz.com.ua/content/images/23/valiza-z-polikarbonatu-wings-wn01-serednia-63l-shampan-wn01pc-m-champagne-44919496105444_+1a04b26fe6.jpg</picture>
+<picture>https://sklad-valiz.com.ua/content/images/23/valiza-z-polikarbonatu-wings-wn01-serednia-63l-shampan-wn01pc-m-champagne-44327043076495_+94c51cf8c3.jpg</picture>
+<picture>https://sklad-valiz.com.ua/content/images/23/valiza-z-polikarbonatu-wings-wn01-serednia-63l-shampan-wn01pc-m-champagne-44678936512585_+038ec889ee.jpg</picture>
+<picture>https://sklad-valiz.com.ua/content/images/23/valiza-z-polikarbonatu-wings-wn01-serednia-63l-shampan-wn01pc-m-champagne-67990094734091_+8249911684.jpg</picture>
+<picture>https://sklad-valiz.com.ua/content/images/23/valiza-z-polikarbonatu-wings-wn01-serednia-63l-shampan-wn01pc-m-champagne-44854374984763_+377414409c.jpg</picture>
+<picture>https://sklad-valiz.com.ua/content/images/23/valiza-z-polikarbonatu-wings-wn01-serednia-63l-shampan-wn01pc-m-champagne-41721872254047_+5ade66e219.jpg</picture>
+<name>Чемодан из поликарбоната Wings WN01 средний 63л шампань (WN01PC-M-Champagne)</name>
+<name_ua>Валіза з полікарбонату Wings WN01 середня 63л шампань (WN01PC-M-Champagne)</name_ua>
+<vendorCode>WN01PC-M-Champagne</vendorCode>
+<vendor>Wings</vendor>
+<country_of_origin>Польша</country_of_origin>
+<description><![CDATA[<p>Валіза з полікарбонату Wings WN01 в розмірі М - це універсальний вибір для подорожей середньої тривалості від 5 до 10 днів або одиночних поїздок, де важливо зберегти баланс між місткістю та компактністю. Валіза призначена для здачі в багажне відділення і є ідельним компромісом для тих, хто не хоче везти надто великий багаж, але потребує достатньо місця для речей. Виготовлення корпусу з полікарбонату забезпечує виробу неперевершену гнучкість, міцність та тривалий термін служби. Цей високоеластичний преміум-матеріал здатний витримувати сильні удари й екстремальний тиск під час завантаження в аеропорту. Завдяки таким властивостям матеріалу валіза є максимально стійкою до розтріскування, надійно захищаючи ваш багаж під час багатьох перельотів. Модель оснащена посиленими поворотними колесами, що забезпечують легкий хід і маневреність у чергах чи на терміналах. Для захисту багажу встановлено вбудований кодовий замок, а внутрішній простір організований з використанням надійних фіксаторів та перегородок. Вага завантаження становить 18-20 кг.</p>]]></description>
+<description_ua><![CDATA[<p>Валіза з полікарбонату Wings WN01 в розмірі М - це універсальний вибір для подорожей середньої тривалості від 5 до 10 днів або одиночних поїздок, де важливо зберегти баланс між місткістю та компактністю. Валіза призначена для здачі в багажне відділення і є ідельним компромісом для тих, хто не хоче везти надто великий багаж, але потребує достатньо місця для речей. Виготовлення корпусу з полікарбонату забезпечує виробу неперевершену гнучкість, міцність та тривалий термін служби. Цей високоеластичний преміум-матеріал здатний витримувати сильні удари й екстремальний тиск під час завантаження в аеропорту. Завдяки таким властивостям матеріалу валіза є максимально стійкою до розтріскування, надійно захищаючи ваш багаж під час багатьох перельотів. Модель оснащена посиленими поворотними колесами, що забезпечують легкий хід і маневреність у чергах чи на терміналах. Для захисту багажу встановлено вбудований кодовий замок, а внутрішній простір організований з використанням надійних фіксаторів та перегородок. Вага завантаження становить 18-20 кг.</p>]]></description_ua>
+<param name="Принт">без принта</param>
+<param name="Состояние">Новый</param>
+<param name="Количество отделений">2</param>
+<param name="Особенности цвета">другое</param>
+<param name="Особенности">выдвижная ручка</param>
+<param name="Цвет">бежевый</param>
+<param name="Тип">чемодан</param>
+<param name="Материал">поликарбонат</param>
+<param name="Половозрастная категория">унисекс</param>
+<param name="Замок">кодовый замок</param>
+<param name="Размер">средний</param>
+<param name="Корпус">жесткий</param>
+</offer>
 <offer id="1273" available="false" portalid="10855">
 <url>https://sklad-valiz.com.ua/ru/valiza-z-polikarbonatu-wings-wn01-serednia-63l-kremova-wn01pc-m-creme/</url>
 <price>2700</price>
@@ -13868,6 +13836,38 @@
 <param name="Особенности цвета">другое</param>
 <param name="Особенности">выдвижная ручка</param>
 <param name="Цвет">Рожеве золото</param>
+<param name="Тип">чемодан</param>
+<param name="Материал">поликарбонат</param>
+<param name="Половозрастная категория">унисекс</param>
+<param name="Замок">кодовый замок</param>
+<param name="Размер">большой</param>
+<param name="Корпус">жесткий</param>
+</offer>
+<offer id="1279" available="false" portalid="10855">
+<url>https://sklad-valiz.com.ua/ru/valiza-z-polikarbonatu-wings-wn01-velyka-97l-chorna-wn01pc-l-black/</url>
+<price>2750</price>
+<currencyId>UAH</currencyId>
+<categoryId>10855</categoryId>
+<picture>https://sklad-valiz.com.ua/content/images/30/valiza-z-polikarbonatu-wings-wn01-velyka-97l-chorna-wn01pc-l-black-89463157520674_+83af55156b.jpg</picture>
+<picture>https://sklad-valiz.com.ua/content/images/30/valiza-z-polikarbonatu-wings-wn01-velyka-97l-chorna-wn01pc-l-black-45406886406092_+6101241c92.jpg</picture>
+<picture>https://sklad-valiz.com.ua/content/images/30/valiza-z-polikarbonatu-wings-wn01-velyka-97l-chorna-wn01pc-l-black-41083854098031_+46fbe71b94.jpg</picture>
+<picture>https://sklad-valiz.com.ua/content/images/30/valiza-z-polikarbonatu-wings-wn01-velyka-97l-chorna-wn01pc-l-black-68349920905124_+ecfc2257ca.jpg</picture>
+<picture>https://sklad-valiz.com.ua/content/images/30/valiza-z-polikarbonatu-wings-wn01-velyka-97l-chorna-wn01pc-l-black-13844882466208_+21100749c8.jpg</picture>
+<picture>https://sklad-valiz.com.ua/content/images/30/valiza-z-polikarbonatu-wings-wn01-velyka-97l-chorna-wn01pc-l-black-12334062141007_+e54df404d1.jpg</picture>
+<picture>https://sklad-valiz.com.ua/content/images/30/valiza-z-polikarbonatu-wings-wn01-velyka-97l-chorna-wn01pc-l-black-89738162602242_+0f545fedd4.jpg</picture>
+<name>Чемодан из поликарбоната Wings WN01 большой 97л черный (WN01PC-L-Black)</name>
+<name_ua>Валіза з полікарбонату Wings WN01 велика 97л чорна (WN01PC-L-Black)</name_ua>
+<vendorCode>WN01PC-L-Black</vendorCode>
+<vendor>Wings</vendor>
+<country_of_origin>Польша</country_of_origin>
+<description><![CDATA[<p>Валіза з полікарбонату Wings WN01 в розмірі L - ідеальний варіант для тривалих відпусток від 10 днів або сімейних подорожей. Ця модель створена для здачі в багаж, пропонуючи максимальний об&rsquo;єм, щоб ви могли взяти всі необхідні речі без жодних компромісів. Завдяки використанню 100% полікарбонату валіза поєднує в собі виняткову міцність та гнучкість корпусних деталей. Така еластичність гарантує максимальну довговічність та надійний захист ваших речей у найекстремальніших умовах. Валіза оснащена посиленою системою поворотних коліс, що дозволяє плавно маневрувати навіть при повному завантаженні. Для безпеки передбачено вбудований кодовий замок, а продуманий внутрішній простір із фіксаторами допоможе акуратно організувати багаж. Вага завантаження становить 22-25 кг.</p>]]></description>
+<description_ua><![CDATA[<p>Валіза з полікарбонату Wings WN01 в розмірі L - ідеальний варіант для тривалих відпусток від 10 днів або сімейних подорожей. Ця модель створена для здачі в багаж, пропонуючи максимальний об&rsquo;єм, щоб ви могли взяти всі необхідні речі без жодних компромісів. Завдяки використанню 100% полікарбонату валіза поєднує в собі виняткову міцність та гнучкість корпусних деталей. Така еластичність гарантує максимальну довговічність та надійний захист ваших речей у найекстремальніших умовах. Валіза оснащена посиленою системою поворотних коліс, що дозволяє плавно маневрувати навіть при повному завантаженні. Для безпеки передбачено вбудований кодовий замок, а продуманий внутрішній простір із фіксаторами допоможе акуратно організувати багаж. Вага завантаження становить 22-25 кг.</p>]]></description_ua>
+<param name="Принт">без принта</param>
+<param name="Состояние">Новый</param>
+<param name="Количество отделений">2</param>
+<param name="Особенности цвета">другое</param>
+<param name="Особенности">выдвижная ручка</param>
+<param name="Цвет">черный</param>
 <param name="Тип">чемодан</param>
 <param name="Материал">поликарбонат</param>
 <param name="Половозрастная категория">унисекс</param>
